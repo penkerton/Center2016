@@ -256,11 +256,11 @@ window.playerGoalsData = [
     "goals": 23
   },
   {
-    "player": "Николай Дмитриев",
-    "group": "Группа Б",
-    "team": "Академия Петрова",
+    "player": "Анна Шабатура",
+    "group": "Группа В",
+    "team": "Метеор",
     "role": "Н",
-    "games": 13,
+    "games": 12,
     "goals": 23
   },
   {
@@ -304,11 +304,11 @@ window.playerGoalsData = [
     "goals": 22
   },
   {
-    "player": "Анна Шабатура",
-    "group": "Группа В",
-    "team": "Метеор",
+    "player": "Николай Дмитриев",
+    "group": "Группа Б",
+    "team": "Академия Петрова",
     "role": "Н",
-    "games": 12,
+    "games": 13,
     "goals": 22
   },
   {
@@ -318,6 +318,14 @@ window.playerGoalsData = [
     "role": "Н",
     "games": 12,
     "goals": 22
+  },
+  {
+    "player": "Александр Недельницын",
+    "group": "Группа Б",
+    "team": "Академия Петрова",
+    "role": "Н",
+    "games": 13,
+    "goals": 21
   },
   {
     "player": "Федор Блинов",
@@ -395,14 +403,6 @@ window.playerGoalsData = [
     "player": "Александр Бугаев",
     "group": "Группа Б",
     "team": "Арена Плей Трактор (Юг)",
-    "role": "Н",
-    "games": 13,
-    "goals": 20
-  },
-  {
-    "player": "Александр Недельницын",
-    "group": "Группа Б",
-    "team": "Академия Петрова",
     "role": "Н",
     "games": 13,
     "goals": 20
@@ -952,14 +952,6 @@ window.playerGoalsData = [
     "goals": 15
   },
   {
-    "player": "Данила Богданов",
-    "group": "Группа В",
-    "team": "Метеор",
-    "role": "Н",
-    "games": 11,
-    "goals": 15
-  },
-  {
     "player": "Егор Лебедев",
     "group": "Группа В",
     "team": "Синяя птица",
@@ -1075,6 +1067,14 @@ window.playerGoalsData = [
     "player": "Владислав Рощин",
     "group": "Группа Б",
     "team": "Красная машина Атлант",
+    "role": "Н",
+    "games": 11,
+    "goals": 14
+  },
+  {
+    "player": "Данила Богданов",
+    "group": "Группа В",
+    "team": "Метеор",
     "role": "Н",
     "games": 11,
     "goals": 14
@@ -1568,14 +1568,6 @@ window.playerGoalsData = [
     "goals": 11
   },
   {
-    "player": "Матвей Решетов",
-    "group": "Группа Б",
-    "team": "Академия Харламова",
-    "role": "Н",
-    "games": 12,
-    "goals": 11
-  },
-  {
     "player": "Никита Чура",
     "group": "Группа Б",
     "team": "Балашиха",
@@ -1779,6 +1771,14 @@ window.playerGoalsData = [
     "player": "Елизавета Кошелева",
     "group": "Группа В",
     "team": "Серебряные акулы",
+    "role": "Н",
+    "games": 12,
+    "goals": 10
+  },
+  {
+    "player": "Матвей Решетов",
+    "group": "Группа Б",
+    "team": "Академия Харламова",
     "role": "Н",
     "games": 12,
     "goals": 10
@@ -2696,14 +2696,6 @@ window.playerGoalsData = [
     "goals": 7
   },
   {
-    "player": "Демид Голованов",
-    "group": "Группа Б",
-    "team": "Академия Харламова",
-    "role": "Н",
-    "games": 12,
-    "goals": 7
-  },
-  {
     "player": "Егор Боярский",
     "group": "Группа В",
     "team": "Пингвины",
@@ -3056,6 +3048,14 @@ window.playerGoalsData = [
     "goals": 6
   },
   {
+    "player": "Степан Гусев",
+    "group": "Группа Б",
+    "team": "Академия Харламова",
+    "role": "З",
+    "games": 13,
+    "goals": 6
+  },
+  {
     "player": "Федор Яковлев",
     "group": "Группа Б",
     "team": "Арена Плей Трактор (Юг)",
@@ -3075,6 +3075,14 @@ window.playerGoalsData = [
     "player": "Даниил Думчев",
     "group": "Группа В",
     "team": "Серебряные акулы",
+    "role": "Н",
+    "games": 12,
+    "goals": 6
+  },
+  {
+    "player": "Демид Голованов",
+    "group": "Группа Б",
+    "team": "Академия Харламова",
     "role": "Н",
     "games": 12,
     "goals": 6
@@ -3468,14 +3476,6 @@ window.playerGoalsData = [
     "group": "Группа Б",
     "team": "Олимпийская деревня - 80",
     "role": "Н",
-    "games": 13,
-    "goals": 5
-  },
-  {
-    "player": "Степан Гусев",
-    "group": "Группа Б",
-    "team": "Академия Харламова",
-    "role": "З",
     "games": 13,
     "goals": 5
   },
@@ -7072,6 +7072,14 @@ window.playerGoalsData = [
     "goals": 1
   },
   {
+    "player": "Михаил Путятин",
+    "group": "Группа Б",
+    "team": "Академия Харламова",
+    "role": "З",
+    "games": 6,
+    "goals": 1
+  },
+  {
     "player": "Александр Степанов",
     "group": "Группа В",
     "team": "Арктика",
@@ -9156,14 +9164,6 @@ window.playerGoalsData = [
     "group": "Группа Б",
     "team": "Витязь (Подольск)",
     "role": "Н",
-    "games": 6,
-    "goals": 0
-  },
-  {
-    "player": "Михаил Путятин",
-    "group": "Группа Б",
-    "team": "Академия Харламова",
-    "role": "З",
     "games": 6,
     "goals": 0
   },
