@@ -1264,6 +1264,14 @@ window.playerGoalsData = [
     "goals": 12
   },
   {
+    "player": "Мирон Погорелов",
+    "group": "Группа В",
+    "team": "Созвездие",
+    "role": "Н",
+    "games": 13,
+    "goals": 12
+  },
+  {
     "player": "Михаил Платонов",
     "group": "Группа Б",
     "team": "Динамо - Солнцево",
@@ -1491,14 +1499,6 @@ window.playerGoalsData = [
     "player": "Мирон Епифанов",
     "group": "Группа Б",
     "team": "Витязь (Подольск)",
-    "role": "Н",
-    "games": 13,
-    "goals": 11
-  },
-  {
-    "player": "Мирон Погорелов",
-    "group": "Группа В",
-    "team": "Созвездие",
     "role": "Н",
     "games": 13,
     "goals": 11
@@ -1840,6 +1840,14 @@ window.playerGoalsData = [
     "goals": 10
   },
   {
+    "player": "Пётр Ушаков",
+    "group": "Группа В",
+    "team": "Сталкер",
+    "role": "Н",
+    "games": 11,
+    "goals": 10
+  },
+  {
     "player": "Тимур Рахимов",
     "group": "Группа Б",
     "team": "Запад - Ястребы",
@@ -2067,14 +2075,6 @@ window.playerGoalsData = [
     "player": "Екатерина Никифорова",
     "group": "Группа Б",
     "team": "Рязань - ВДВ",
-    "role": "Н",
-    "games": 11,
-    "goals": 9
-  },
-  {
-    "player": "Пётр Ушаков",
-    "group": "Группа В",
-    "team": "Сталкер",
     "role": "Н",
     "games": 11,
     "goals": 9
@@ -2680,14 +2680,6 @@ window.playerGoalsData = [
     "goals": 7
   },
   {
-    "player": "Владимир Миронцев",
-    "group": "Группа В",
-    "team": "Созвездие",
-    "role": "Н",
-    "games": 12,
-    "goals": 7
-  },
-  {
     "player": "Георгий Давидов",
     "group": "Группа Б",
     "team": "Олимпийская деревня - 80",
@@ -3069,6 +3061,14 @@ window.playerGoalsData = [
     "team": "Созвездие",
     "role": "Н",
     "games": 13,
+    "goals": 6
+  },
+  {
+    "player": "Владимир Миронцев",
+    "group": "Группа В",
+    "team": "Созвездие",
+    "role": "Н",
+    "games": 12,
     "goals": 6
   },
   {
@@ -6408,14 +6408,6 @@ window.playerGoalsData = [
     "goals": 1
   },
   {
-    "player": "Даниил Суйц",
-    "group": "Группа В",
-    "team": "Сталкер",
-    "role": "З",
-    "games": 10,
-    "goals": 1
-  },
-  {
     "player": "Дмитрий Белов",
     "group": "Группа А",
     "team": "Локомотив",
@@ -8075,6 +8067,14 @@ window.playerGoalsData = [
     "player": "Дамир Сарыев",
     "group": "Группа А",
     "team": "Крылья Советов",
+    "role": "З",
+    "games": 10,
+    "goals": 0
+  },
+  {
+    "player": "Даниил Суйц",
+    "group": "Группа В",
+    "team": "Сталкер",
     "role": "З",
     "games": 10,
     "goals": 0
