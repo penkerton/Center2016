@@ -1,5 +1,5 @@
 window.siteData = {
-  "generatedAt": "2026-12-02T00:48:41.003Z",
+  "generatedAt": "2026-12-03T01:23:22.860Z",
   "seasonId": 5,
   "source": {
     "label": "Федерация хоккея Москвы",

@@ -3618,8 +3618,8 @@ window.tournamentMatchesData = [
     "id": 22119,
     "homeTeam": "Русь",
     "awayTeam": "Красная машина Атлант",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 19,
+    "awayGoals": 8,
     "date": "2026-12-02",
     "time": "10:15",
     "groupId": 312,
@@ -3627,14 +3627,14 @@ window.tournamentMatchesData = [
     "group": "Группа Б",
     "tour": "8 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 23676,
     "homeTeam": "Динамо",
     "awayTeam": "Красная машина Юниор",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 3,
+    "awayGoals": 2,
     "date": "2026-12-02",
     "time": "13:45",
     "groupId": 309,
@@ -3642,7 +3642,7 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "10 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 22266,
