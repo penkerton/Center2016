@@ -3936,7 +3936,7 @@ window.tournamentMatchesData = [
     "homeGoals": null,
     "awayGoals": null,
     "date": "2026-12-11",
-    "time": "",
+    "time": "13:30",
     "groupId": 309,
     "tournamentId": 48,
     "group": "Группа А",
