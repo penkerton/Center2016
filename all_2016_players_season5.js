@@ -56,6 +56,14 @@ window.playerGoalsData = [
     "goals": 36
   },
   {
+    "player": "Николь Гриценко",
+    "group": "Группа Б",
+    "team": "Русь",
+    "role": "Н",
+    "games": 12,
+    "goals": 35
+  },
+  {
     "player": "Дмитрий Харитохин",
     "group": "Группа Б",
     "team": "Витязь (Подольск)",
@@ -69,14 +77,6 @@ window.playerGoalsData = [
     "team": "Буран Москва",
     "role": "Н",
     "games": 13,
-    "goals": 33
-  },
-  {
-    "player": "Николь Гриценко",
-    "group": "Группа Б",
-    "team": "Русь",
-    "role": "Н",
-    "games": 12,
     "goals": 33
   },
   {
@@ -584,14 +584,6 @@ window.playerGoalsData = [
     "goals": 18
   },
   {
-    "player": "Артемий Старченко",
-    "group": "Группа Б",
-    "team": "Русь",
-    "role": "Н",
-    "games": 12,
-    "goals": 18
-  },
-  {
     "player": "Владимир Рыбников",
     "group": "Группа В",
     "team": "Метеор",
@@ -763,6 +755,14 @@ window.playerGoalsData = [
     "player": "Александр Акатов",
     "group": "Группа Б",
     "team": "Академия Харламова",
+    "role": "Н",
+    "games": 12,
+    "goals": 16
+  },
+  {
+    "player": "Артемий Старченко",
+    "group": "Группа Б",
+    "team": "Русь",
     "role": "Н",
     "games": 12,
     "goals": 16
