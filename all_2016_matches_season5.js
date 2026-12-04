@@ -3468,8 +3468,8 @@ window.tournamentMatchesData = [
     "id": 22236,
     "homeTeam": "Русь",
     "awayTeam": "Рыцари",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 0,
+    "awayGoals": 0,
     "date": "2026-11-28",
     "time": "11:00",
     "groupId": 312,
@@ -3477,7 +3477,7 @@ window.tournamentMatchesData = [
     "group": "Группа Б",
     "tour": "14 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 22560,
@@ -3645,19 +3645,49 @@ window.tournamentMatchesData = [
     "status": 2
   },
   {
+    "id": 22269,
+    "homeTeam": "Гранит",
+    "awayTeam": "Академия Харламова",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "date": "2026-12-03",
+    "time": "11:45",
+    "groupId": 312,
+    "tournamentId": 51,
+    "group": "Группа Б",
+    "tour": "15 тур",
+    "tournament": "2016 г.р. 26/27 (формат 4х4)",
+    "status": 2
+  },
+  {
+    "id": 22587,
+    "homeTeam": "Академия Бирюкова",
+    "awayTeam": "Метеор",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "date": "2026-12-03",
+    "time": "17:15",
+    "groupId": 315,
+    "tournamentId": 51,
+    "group": "Группа В",
+    "tour": "15 тур",
+    "tournament": "2016 г.р. 26/27 (формат 4х4)",
+    "status": 2
+  },
+  {
     "id": 22266,
     "homeTeam": "Рязань - ВДВ",
     "awayTeam": "Академия Петрова",
-    "homeGoals": null,
-    "awayGoals": null,
-    "date": "2026-12-05",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "date": "2026-12-04",
     "time": "",
     "groupId": 312,
     "tournamentId": 51,
     "group": "Группа Б",
     "tour": "15 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 22275,
@@ -3753,21 +3783,6 @@ window.tournamentMatchesData = [
     "id": 22272,
     "homeTeam": "Рыцари",
     "awayTeam": "Белые медведи",
-    "homeGoals": null,
-    "awayGoals": null,
-    "date": "2026-12-05",
-    "time": "11:45",
-    "groupId": 312,
-    "tournamentId": 51,
-    "group": "Группа Б",
-    "tour": "15 тур",
-    "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
-  },
-  {
-    "id": 22269,
-    "homeTeam": "Гранит",
-    "awayTeam": "Академия Харламова",
     "homeGoals": null,
     "awayGoals": null,
     "date": "2026-12-05",
@@ -3912,21 +3927,6 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "11 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
-  },
-  {
-    "id": 22587,
-    "homeTeam": "Академия Бирюкова",
-    "awayTeam": "Метеор",
-    "homeGoals": null,
-    "awayGoals": null,
-    "date": "2026-12-05",
-    "time": "17:15",
-    "groupId": 315,
-    "tournamentId": 51,
-    "group": "Группа В",
-    "tour": "15 тур",
-    "tournament": "2016 г.р. 26/27 (формат 4х4)",
     "status": 0
   },
   {
