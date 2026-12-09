@@ -504,6 +504,14 @@ window.playerGoalsData = [
     "goals": 20
   },
   {
+    "player": "Мирослав Степаньков",
+    "group": "Группа Б",
+    "team": "Красная машина Атлант",
+    "role": "Н",
+    "games": 14,
+    "goals": 20
+  },
+  {
     "player": "Муслим Казымов",
     "group": "Группа Б",
     "team": "Динамо - Солнцево",
@@ -587,14 +595,6 @@ window.playerGoalsData = [
     "player": "Артемий Старченко",
     "group": "Группа Б",
     "team": "Русь",
-    "role": "Н",
-    "games": 14,
-    "goals": 19
-  },
-  {
-    "player": "Мирослав Степаньков",
-    "group": "Группа Б",
-    "team": "Красная машина Атлант",
     "role": "Н",
     "games": 14,
     "goals": 19
@@ -2672,17 +2672,17 @@ window.playerGoalsData = [
     "goals": 8
   },
   {
-    "player": "Богдан Кулага",
+    "player": "Михаил Морозов",
     "group": "Группа Б",
-    "team": "Динамо - Солнцево",
+    "team": "Олимпийская деревня - 80",
     "role": "Н",
-    "games": 14,
+    "games": 15,
     "goals": 7
   },
   {
-    "player": "Максим Строк",
+    "player": "Богдан Кулага",
     "group": "Группа Б",
-    "team": "Олимпийская деревня - 80",
+    "team": "Динамо - Солнцево",
     "role": "Н",
     "games": 14,
     "goals": 7
@@ -3096,14 +3096,6 @@ window.playerGoalsData = [
     "goals": 7
   },
   {
-    "player": "Михаил Морозов",
-    "group": "Группа Б",
-    "team": "Олимпийская деревня - 80",
-    "role": "Н",
-    "games": 15,
-    "goals": 6
-  },
-  {
     "player": "Алексей Новокрещенов",
     "group": "Группа Б",
     "team": "Белые медведи",
@@ -3132,6 +3124,14 @@ window.playerGoalsData = [
     "group": "Группа Б",
     "team": "Снежные барсы",
     "role": "З",
+    "games": 14,
+    "goals": 6
+  },
+  {
+    "player": "Максим Строк",
+    "group": "Группа Б",
+    "team": "Олимпийская деревня - 80",
+    "role": "Н",
     "games": 14,
     "goals": 6
   },
@@ -6408,14 +6408,6 @@ window.playerGoalsData = [
     "goals": 1
   },
   {
-    "player": "Иван Дулкин",
-    "group": "Группа Б",
-    "team": "Красная машина Атлант",
-    "role": "Н",
-    "games": 12,
-    "goals": 1
-  },
-  {
     "player": "Максим Загвозкин",
     "group": "Группа В",
     "team": "Янтарь",
@@ -7716,6 +7708,14 @@ window.playerGoalsData = [
     "group": "Группа Б",
     "team": "Красная машина Атлант",
     "role": "В",
+    "games": 12,
+    "goals": 0
+  },
+  {
+    "player": "Иван Дулкин",
+    "group": "Группа Б",
+    "team": "Красная машина Атлант",
+    "role": "Н",
     "games": 12,
     "goals": 0
   },
@@ -10652,6 +10652,14 @@ window.playerGoalsData = [
     "group": "Группа А",
     "team": "Спартак",
     "role": "З",
+    "games": 0,
+    "goals": 0
+  },
+  {
+    "player": "Вадим Селиванов",
+    "group": "Группа В",
+    "team": "Синяя птица",
+    "role": "В",
     "games": 0,
     "goals": 0
   },
