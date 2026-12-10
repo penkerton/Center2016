@@ -336,6 +336,14 @@ window.playerGoalsData = [
     "goals": 23
   },
   {
+    "player": "Марат Фазылов",
+    "group": "Группа Б",
+    "team": "Белые медведи",
+    "role": "Н",
+    "games": 12,
+    "goals": 23
+  },
+  {
     "player": "Михаил Васьков",
     "group": "Группа В",
     "team": "Сталкер",
@@ -416,14 +424,6 @@ window.playerGoalsData = [
     "goals": 22
   },
   {
-    "player": "Марат Фазылов",
-    "group": "Группа Б",
-    "team": "Белые медведи",
-    "role": "Н",
-    "games": 12,
-    "goals": 22
-  },
-  {
     "player": "Сергей Ерашов",
     "group": "Группа В",
     "team": "Янтарь",
@@ -467,14 +467,6 @@ window.playerGoalsData = [
     "player": "Лев Хатеев",
     "group": "Группа В",
     "team": "Центр",
-    "role": "Н",
-    "games": 12,
-    "goals": 21
-  },
-  {
-    "player": "Роман Жаров",
-    "group": "Группа Б",
-    "team": "Белые медведи",
     "role": "Н",
     "games": 12,
     "goals": 21
@@ -571,6 +563,14 @@ window.playerGoalsData = [
     "player": "Ринат Жамалетдинов",
     "group": "Группа В",
     "team": "Северная звезда",
+    "role": "Н",
+    "games": 12,
+    "goals": 20
+  },
+  {
+    "player": "Роман Жаров",
+    "group": "Группа Б",
+    "team": "Белые медведи",
     "role": "Н",
     "games": 12,
     "goals": 20
