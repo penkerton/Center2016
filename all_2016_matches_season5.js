@@ -3975,21 +3975,6 @@ window.tournamentMatchesData = [
     "status": 0
   },
   {
-    "id": 23721,
-    "homeTeam": "Арена Плей Трактор (Север)",
-    "awayTeam": "Академия Михайлова (Тула)",
-    "homeGoals": null,
-    "awayGoals": null,
-    "date": "2026-12-19",
-    "time": "",
-    "groupId": 309,
-    "tournamentId": 48,
-    "group": "Группа А",
-    "tour": "12 тур",
-    "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
-  },
-  {
     "id": 23718,
     "homeTeam": "Крылья Советов",
     "awayTeam": "Локомотив",
@@ -4012,6 +3997,21 @@ window.tournamentMatchesData = [
     "awayGoals": null,
     "date": "2026-12-19",
     "time": "",
+    "groupId": 309,
+    "tournamentId": 48,
+    "group": "Группа А",
+    "tour": "12 тур",
+    "tournament": "2016 г.р. 26/27 (формат 5х5)",
+    "status": 0
+  },
+  {
+    "id": 23721,
+    "homeTeam": "Арена Плей Трактор (Север)",
+    "awayTeam": "Академия Михайлова (Тула)",
+    "homeGoals": null,
+    "awayGoals": null,
+    "date": "2026-12-19",
+    "time": "13:30",
     "groupId": 309,
     "tournamentId": 48,
     "group": "Группа А",
