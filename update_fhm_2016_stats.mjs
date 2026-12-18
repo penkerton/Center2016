@@ -19,6 +19,7 @@
 
 import fs from "node:fs/promises";
 import path from "node:path";
+import { selectGroups } from "./scripts/lib/fhm-groups.mjs";
 
 const OUTPUT_FILE_DEFAULT = "all_2016_players_season5.js";
 const OUTPUT_MATCHES_FILE_DEFAULT = "all_2016_matches_season5.js";
@@ -30,9 +31,9 @@ const MIN_VALID_RATIO = 0.6;
 /* Идентификаторы ФХМ. Меняются при смене сезона/регламента — см. документацию. */
 const TARGET_TOURNAMENT_GROUPS = [
   // «2016 г.р. 26/27 (формат 4х4)»: Группа Б и Группа В (в Группе В играет «Центр»)
-  { tournamentId: 51, groupIds: [312, 315] },
+  { tournamentId: 51, groupNames: ["Группа Б", "Группа В"] },
   // «2016 г.р. 26/27 (формат 5х5)»: Группа А
-  { tournamentId: 48, groupIds: [309] },
+  { tournamentId: 48, groupNames: ["Группа А"] },
 ];
 const OWN_TEAM_ID_DEFAULT = 604; // «Центр 2016»
 const SOURCE_SITE = "https://fhmoscow.com";
@@ -451,6 +452,7 @@ async function main() {
 
   const teams = [];
   const competitions = [];
+  const previousGroups = [];
 
   for (const target of TARGET_TOURNAMENT_GROUPS) {
     const tournamentId = Number(target.tournamentId);
@@ -466,27 +468,31 @@ async function main() {
       }),
     );
 
-    let stage = stages.find((item) => item?.current === true);
+    const currentIndex = stages.findIndex((item) => item?.current === true);
+    const regularStages = stages.slice(0, currentIndex + 1).filter((item) => item && !item.transition && !item.playOff);
+    const stage = regularStages.at(-1);
     if (!stage) {
-      stage = stages.find((item) => item?.transition !== true);
+      throw new Error(`No regular stage found for tournament ${tournamentId}`);
     }
 
-    if (!stage) {
-      throw new Error(`No stage found for tournament ${tournamentId} (${String(tournament?.name ?? "")})`);
+    async function groupsForStage(item) {
+      const groups = await invokeFhmPost(`${SOURCE_SITE}/api/filter/group`, {
+        stage: Number(item.id),
+      });
+      return selectGroups(toArray(groups), target.groupNames, item.name);
     }
 
-    const groups = toArray(
-      await invokeFhmPost(`${SOURCE_SITE}/api/filter/group`, {
-        stage: Number(stage.id),
-      }),
-    );
-
-    for (const groupId of target.groupIds) {
-      const group = groups.find((item) => Number(item?.id) === Number(groupId));
-      if (!group) {
-        throw new Error(`Group ${groupId} not found in tournament ${tournamentId} (${String(tournament?.name ?? "")})`);
+    // В календаре сохраняем прошедшие этапы, в таблице и составах — только текущий.
+    for (const previous of regularStages.slice(0, -1)) {
+      for (const group of await groupsForStage(previous)) {
+        previousGroups.push({
+          tournamentId, tournamentName: tournament.name, stageId: Number(previous.id),
+          groupId: Number(group.id), groupName: group.name,
+        });
       }
+    }
 
+    for (const group of await groupsForStage(stage)) {
       const groupTeams = toArray(
         await invokeFhmPost(`${SOURCE_SITE}/api/filter/team`, {
           group: Number(group.id),
@@ -591,7 +597,7 @@ async function main() {
 
   const allMatchItems = [];
 
-  for (const competition of competitions) {
+  for (const competition of [...competitions, ...previousGroups]) {
     const tours = toArray(
       await invokeFhmPost(`${SOURCE_SITE}/api/filter/tour`, {
         season: options.seasonId,
