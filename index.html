@@ -70,6 +70,7 @@
         </nav>
 
         <div class="header-actions">
+          <select id="stage-switch" aria-label="Сезон и этап турнира" aria-controls="dashboard standings" hidden></select>
           <span class="live-chip" id="live-clock" aria-label="Текущее время по Москве">--:--:-- МСК</span>
           <div class="theme-picker" role="group" aria-label="Тема оформления">
             <button
@@ -179,7 +180,6 @@
             <h2 id="standings-title" data-step="02">Турнирная таблица</h2>
           </div>
 
-          <div id="stage-switch" class="standings-tabs reveal" role="group" aria-label="Этап турнира" hidden></div>
           <div class="standings-tabs reveal" role="tablist" aria-label="Вкладки турнирной таблицы">
             <button
               class="standings-tab"

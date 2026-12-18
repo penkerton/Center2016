@@ -15,7 +15,7 @@ import { initDashboard } from "./modules/dashboard.js";
 import { initH2hMatrix } from "./modules/h2h-matrix.js";
 import { initHeader } from "./modules/header.js";
 import { initMatches } from "./modules/matches.js";
-import { initMeta } from "./modules/meta.js";
+import { initMeta, renderStageMeta } from "./modules/meta.js";
 import { initMotion } from "./modules/motion.js";
 import { initStandingsTable } from "./modules/standings-table.js";
 import { initStats } from "./modules/stats.js";
@@ -28,12 +28,8 @@ function start() {
     const reduceMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false;
     const canHover = window.matchMedia?.("(hover: hover)").matches ?? false;
     const data = readSiteData();
-    const rows = data.primary ? computeStandings(data.primary.teams, data.groupMatches) : [];
-    const metrics = teamMetrics(rows, data.ownTeamName);
-
     initTheme();
-    initMeta({ meta: data.meta, primary: data.primary, ownTeamName: data.ownTeamName, scheduler });
-    initDashboard({ metrics, rows });
+    initMeta({ meta: data.meta, scheduler });
 
     const seasonLabel = data.meta?.season?.label ?? "";
     const stageSwitch = $("#stage-switch");
@@ -42,26 +38,27 @@ function start() {
     function selectStage(index) {
       const stage = data.stages[index];
       if (!stage) return;
-      const stageRows = stage.groupId === data.primary.groupId ? rows : computeStandings(stage.teams, stage.matches);
-      const label = [stage.groupName, stage.stageName, data.meta.season.yearLabel].filter(Boolean).join(", ");
+      const stageRows = computeStandings(stage.teams, stage.matches);
+      initDashboard({ metrics: teamMetrics(stageRows, data.ownTeamName), rows: stageRows });
+      renderStageMeta({ meta: data.meta, primary: stage, ownTeamName: data.ownTeamName });
+      const label = [stage.groupName, stage.stageName, stage.code].filter(Boolean).join(", ");
       const caption = `Турнирная таблица, ${label}`;
       if (table) table.update(stageRows, caption);
       else table = initStandingsTable({ rows: stageRows, ownTeamName: data.ownTeamName, caption });
       matrix = initH2hMatrix({ rows: stageRows, matches: stage.matches, caption: `Матрица очных встреч, ${label}` });
       if (!$("#standings-panel-matrix").hidden) matrix.render();
-      stageSwitch?.querySelectorAll("button").forEach((button, i) => {
-        button.setAttribute("aria-pressed", String(i === index));
-      });
     }
-    if (stageSwitch && data.stages.length > 1) {
-      data.stages.forEach((stage, index) => {
-        const button = document.createElement("button");
-        button.type = "button";
-        button.className = "standings-tab";
-        button.textContent = ["Этап I", "Этап II"][index] ?? stage.stageName;
-        button.addEventListener("click", () => selectStage(index));
-        stageSwitch.append(button);
-      });
+    if (stageSwitch && data.stages.length) {
+      const counts = new Map();
+      for (const stage of data.stages) {
+        const code = stage.code || data.meta.season.code;
+        const number = (counts.get(code) ?? 0) + 1;
+        counts.set(code, number);
+        const numeral = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"][number - 1] ?? number;
+        stageSwitch.add(new Option(`${code} - этап - ${numeral}`, `${code}:${stage.stageId}`));
+      }
+      stageSwitch.selectedIndex = data.stages.length - 1;
+      stageSwitch.addEventListener("change", () => selectStage(stageSwitch.selectedIndex));
       stageSwitch.hidden = false;
     }
     selectStage(data.stages.length - 1);

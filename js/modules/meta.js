@@ -64,17 +64,22 @@ function renderDashboardNote({ meta, primary, ownTeamName }) {
   if (season.yearLabel) parts.push(`турнире ${season.yearLabel}`);
   if (season.format) parts.push(`формат ${season.format}`);
   if (primary?.groupName) parts.push(lowerFirst(primary.groupName));
+  parts.push(`${lowerFirst(primary.stageName)} сезона ${season.code}`);
 
-  note.innerHTML = `Показатели «${escapeHtml(ownTeamName)}»${parts.length ? ` в ${parts.join(", ")}` : ""}. Данные обновлены <span class="data-snapshot-date">—</span>.`;
+  note.innerHTML = `Показатели «${escapeHtml(ownTeamName)}»${parts.length ? ` в ${parts.join(", ")}` : ""}. Данные обновлены <span class="data-snapshot-date">${escapeHtml(formatGeneratedAt(meta.generatedAt)?.date ?? "—")}</span>.`;
 }
 
-export function initMeta({ meta, primary, ownTeamName, scheduler }) {
-  const generated = formatGeneratedAt(meta?.generatedAt);
+export function renderStageMeta({ meta, primary, ownTeamName }) {
+  const season = { ...meta.season, code: primary.code, label: primary.label, stage: primary.stageName,
+    format: primary.format, yearLabel: primary.yearLabel };
+  const groupName = primary.groupName.replace(` (${primary.stageName})`, "");
+  const selected = { meta: { ...meta, season }, primary: { ...primary, groupName } };
+  renderHeroTexts(selected);
+  renderDashboardNote({ ...selected, ownTeamName });
+}
 
-  if (meta) {
-    renderHeroTexts({ meta, primary });
-    renderDashboardNote({ meta, primary, ownTeamName });
-  }
+export function initMeta({ meta, scheduler }) {
+  const generated = formatGeneratedAt(meta?.generatedAt);
 
   const applySnapshot = () => {
     $$(".data-snapshot-date").forEach((node) => {

@@ -164,6 +164,22 @@
         gap: 8px;
       }
 
+      #stage-switch {
+        width: auto;
+        min-height: 36px;
+        padding: 5px 8px;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        background: var(--bg-soft);
+        color: var(--text);
+        font: inherit;
+        font-size: 0.82rem;
+        font-weight: 650;
+        cursor: pointer;
+      }
+
+      #stage-switch:hover, #stage-switch:focus-visible { border-color: var(--ice); }
+
       .live-chip {
         display: inline-flex;
         align-items: center;

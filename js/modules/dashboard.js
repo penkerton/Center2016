@@ -4,6 +4,7 @@ import { $ } from "../lib/dom.js";
 import {
   capitalize,
   decimals1Fmt,
+  decimals2Fmt,
   escapeHtml,
   ordinalFeminine,
   ordinalMasculine,
@@ -19,7 +20,7 @@ function tileHtml({ variant = "", label, valueHtml, note }) {
             </article>`;
 }
 
-function buildTiles(metrics) {
+function buildTiles(metrics, started) {
   const {
     place,
     total,
@@ -38,7 +39,7 @@ function buildTiles(metrics) {
   } = metrics;
 
   const pointsNote = [`${points} ${plural(points, "очко", "очка", "очков")}`];
-  if (tiedTeams.length) {
+  if (started && tiedTeams.length) {
     pointsNote.push(`столько же, сколько у ${quotedList(tiedTeams)}`);
   }
 
@@ -56,8 +57,8 @@ function buildTiles(metrics) {
     tileHtml({
       variant: "accent",
       label: "Место",
-      valueHtml: `${place}<span class="tile-total"> / ${total}</span>`,
-      note: pointsNote.join(", "),
+      valueHtml: `${started ? place : "—"}<span class="tile-total"> / ${total}</span>`,
+      note: started ? pointsNote.join(", ") : "Этап ещё не начался",
     }),
     tileHtml({
       label: "Игры",
@@ -79,15 +80,13 @@ function buildTiles(metrics) {
       variant: "good",
       label: "Разница шайб",
       valueHtml: `${sign}<span data-count="${diffAbs}">${diffAbs}</span>`,
-      note: `${capitalize(ordinalFeminine(diffRank))} разница в турнире`,
+      note: started ? `${capitalize(ordinalFeminine(diffRank))} разница в турнире` : "Нет сыгранных матчей",
     }),
     tileHtml({
       variant: "warn",
       label: "Очков за игру",
-      valueHtml: `<span data-count="${pointsPerGame.toFixed(2)}" data-decimals="2">${decimals1Fmt.format(
-        pointsPerGame,
-      )}</span>`,
-      note: `${capitalize(ordinalMasculine(ppgRank))} показатель в таблице`,
+      valueHtml: `<span data-count="${pointsPerGame.toFixed(2)}" data-decimals="2">${decimals2Fmt.format(pointsPerGame)}</span>`,
+      note: started ? `${capitalize(ordinalMasculine(ppgRank))} показатель в таблице` : "Нет сыгранных матчей",
     }),
   ];
 }
@@ -121,7 +120,7 @@ export function initDashboard({ metrics, rows }) {
   const chartContainer = $("#chart-rows");
 
   if (tilesContainer) {
-    tilesContainer.innerHTML = metrics ? buildTiles(metrics).join("") : "";
+    tilesContainer.innerHTML = metrics ? buildTiles(metrics, rows.some((row) => row.games > 0)).join("") : "";
   }
   renderChart(chartContainer, rows);
 }
