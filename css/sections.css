@@ -1124,6 +1124,33 @@
         border-color: currentColor;
       }
 
+      .theme-picker {
+        display: inline-flex;
+        align-items: center;
+        gap: 2px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 2px;
+        background: var(--bg-soft);
+      }
+
+      .theme-picker button {
+        padding: 8px 12px;
+        border: 0;
+        border-radius: inherit;
+        background: transparent;
+        color: var(--muted);
+        font: inherit;
+        cursor: pointer;
+      }
+
+      .theme-picker button:hover { color: var(--text); }
+      .theme-picker button[aria-pressed="true"] {
+        background: var(--text);
+        color: var(--bg);
+        font-weight: 600;
+      }
+
       .footer-links {
         display: flex;
         flex-wrap: wrap;

@@ -72,25 +72,6 @@
         <div class="header-actions">
           <select id="stage-switch" aria-label="Сезон и этап турнира" aria-controls="dashboard standings" hidden></select>
           <span class="live-chip" id="live-clock" aria-label="Текущее время по Москве">--:--:-- МСК</span>
-          <div class="theme-picker" role="group" aria-label="Тема оформления">
-            <button
-              class="swatch swatch-club-light"
-              type="button"
-              data-theme-value="club-light"
-              data-label="Клубная светлая"
-              aria-label="Тема: Клубная светлая"
-              aria-pressed="true"
-            ></button>
-            <button
-              class="swatch swatch-club-dark"
-              type="button"
-              data-theme-value="club-dark"
-              data-label="Клубная тёмная"
-              aria-label="Тема: Клубная тёмная"
-              aria-pressed="false"
-              tabindex="-1"
-            ></button>
-          </div>
           <button class="icon-btn burger" id="nav-toggle" type="button" aria-label="Меню" aria-expanded="false" aria-controls="primary-nav">
             <span></span><span></span><span></span>
           </button>
@@ -416,6 +397,11 @@
           <a href="https://fhmoscow.com/" target="_blank" rel="noopener noreferrer" data-team-link>страница команды</a>.
           Данные за <span class="data-snapshot-date">—</span>. Следующее обновление в <strong id="next-update-time">--:-- МСК</strong>.
         </p>
+        <div class="theme-picker" role="group" aria-label="Тема оформления">
+          <button class="swatch" type="button" data-theme-value="club-dark" aria-pressed="false" tabindex="-1">Тёмная</button>
+          <span aria-hidden="true">/</span>
+          <button class="swatch" type="button" data-theme-value="club-light" aria-pressed="true">Светлая</button>
+        </div>
         <div class="footer-links">
           <a href="#dashboard">Обзор</a>
           <a href="#standings">Таблица</a>
