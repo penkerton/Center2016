@@ -935,64 +935,6 @@
       /* ==========================================================================
          9. Дни рождения
          ========================================================================== */
-      .bday-tabs {
-        display: inline-flex;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 6px;
-        margin: 0 0 14px;
-        padding: 6px;
-        border: 1px solid var(--line);
-        border-radius: 999px;
-        background: color-mix(in srgb, var(--bg-soft) 58%, transparent);
-      }
-
-      .bday-tab {
-        min-height: 38px;
-        padding: 7px 14px;
-        border: 1px solid transparent;
-        border-radius: 999px;
-        background: transparent;
-        color: var(--muted);
-        font: inherit;
-        font-size: 0.88rem;
-        font-weight: 700;
-        letter-spacing: 0.04em;
-        text-transform: uppercase;
-        cursor: pointer;
-        transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-      }
-
-      .bday-tab[aria-selected="true"] {
-        border-color: color-mix(in srgb, var(--ice) 34%, transparent);
-        background: linear-gradient(120deg, color-mix(in srgb, var(--accent) 26%, transparent), color-mix(in srgb, var(--ice) 14%, transparent));
-        color: var(--text);
-      }
-
-      .bday-tab:focus-visible {
-        outline: 2px solid color-mix(in srgb, var(--ice) 82%, transparent);
-        outline-offset: 2px;
-      }
-
-      .bday-tab .count {
-        margin-left: 6px;
-        padding: 1px 9px;
-        border-radius: 999px;
-        background: var(--surface-2);
-        border: 1px solid var(--line);
-        color: var(--muted);
-        font-size: 0.74rem;
-        font-weight: 700;
-      }
-
-      .bday-panels {
-        display: grid;
-      }
-
-      .bday-panel[hidden] {
-        display: none;
-      }
-
       .bday-col {
         padding: 20px;
         border: 1px solid var(--line);
@@ -1002,14 +944,6 @@
         -webkit-backdrop-filter: blur(14px);
         overflow: hidden;
         isolation: isolate;
-      }
-
-      .bday-col h3 {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        margin: 0 0 14px;
-        font-size: 1.02rem;
       }
 
       .bday-list {
@@ -1045,6 +979,7 @@
       }
 
       .bday-item .who strong {
+        overflow-wrap: anywhere;
         font-weight: 600;
         font-size: 0.95rem;
       }
@@ -1089,10 +1024,6 @@
         50% {
           box-shadow: 0 0 0 4px color-mix(in srgb, var(--amber) 18%, transparent);
         }
-      }
-
-      .bday-item.past {
-        opacity: 0.72;
       }
 
       /* ==========================================================================

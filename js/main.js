@@ -82,7 +82,6 @@ function start() {
       },
     });
     initTabs($("#matches"));
-    initTabs($("#birthdays"));
 
     initMotion({ reduceMotion, canHover });
     initHeader({ scheduler });

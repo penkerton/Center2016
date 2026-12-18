@@ -341,50 +341,10 @@
         <div class="wrap">
           <div class="section-head reveal">
             <h2 id="bday-title" data-step="05">Дни рождения</h2>
+            <p id="bday-range"></p>
           </div>
-
-          <div class="bday-tabs reveal" role="tablist" aria-label="Вкладки дней рождения">
-            <button
-              class="bday-tab"
-              id="bday-tab-upcoming"
-              role="tab"
-              type="button"
-              aria-selected="true"
-              aria-controls="bday-panel-upcoming"
-              tabindex="0"
-            >
-              Предстоящие <span class="count" id="bday-upcoming-count">0</span>
-            </button>
-            <button
-              class="bday-tab"
-              id="bday-tab-past"
-              role="tab"
-              type="button"
-              aria-selected="false"
-              aria-controls="bday-panel-past"
-              tabindex="-1"
-            >
-              Прошедшие <span class="count" id="bday-past-count">0</span>
-            </button>
-          </div>
-
-          <div class="bday-panels">
-            <article id="bday-panel-upcoming" class="bday-col reveal spotlight bday-panel" role="tabpanel" aria-labelledby="bday-tab-upcoming">
-              <h3>Предстоящие дни рождения</h3>
-              <ul class="bday-list" id="bday-upcoming"></ul>
-            </article>
-
-            <article
-              id="bday-panel-past"
-              class="bday-col reveal spotlight bday-panel"
-              style="--delay: 120ms"
-              role="tabpanel"
-              aria-labelledby="bday-tab-past"
-              hidden
-            >
-              <h3>Прошедшие дни рождения</h3>
-              <ul class="bday-list" id="bday-past"></ul>
-            </article>
+          <div class="bday-col reveal spotlight">
+            <ul class="bday-list" id="bday-upcoming" aria-describedby="bday-range"></ul>
           </div>
         </div>
       </section>

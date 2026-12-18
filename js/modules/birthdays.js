@@ -6,93 +6,49 @@
 import { $, setText } from "../lib/dom.js";
 import { dayNumber, escapeHtml, moscowDayNumber, moscowParts, plural } from "../lib/format.js";
 
-function buildEntry(entry, todayNumber, currentYear) {
-  const thisYearNumber = dayNumber(currentYear, entry.birth.month, entry.birth.day);
-  const upcoming = todayNumber <= thisYearNumber;
-  const nextNumber = upcoming ? thisYearNumber : dayNumber(currentYear + 1, entry.birth.month, entry.birth.day);
+const calendarDate = new Intl.DateTimeFormat("ru-RU", {
+  day: "2-digit", month: "2-digit", year: "numeric", timeZone: "UTC",
+});
+const formatDay = (number) => calendarDate.format(number * 86400000);
 
-  return {
-    ...entry,
-    upcoming,
-    daysUntil: nextNumber - todayNumber,
-    daysAgo: todayNumber - thisYearNumber,
-    age: currentYear - entry.birth.year,
-  };
+export function birthdayCalendar(roster, now) {
+  const { year, month, day } = moscowParts(now);
+  const today = dayNumber(year, month, day);
+  const end = dayNumber(year + 1, month, day) - 1;
+  const entries = roster.filter((entry) => entry.birth).map(({ player, birth }) => {
+    // В невисокосном году dayNumber переносит 29 февраля на 1 марта.
+    const thisYear = dayNumber(year, birth.month, birth.day);
+    const nextYear = thisYear < today ? year + 1 : year;
+    const next = dayNumber(nextYear, birth.month, birth.day);
+    return { player, age: nextYear - birth.year, daysUntil: next - today, date: formatDay(next) };
+  }).sort((a, b) => a.daysUntil - b.daysUntil);
+
+  return { entries, range: `${formatDay(today)} — ${formatDay(end)}` };
 }
 
-function itemHtml(entry) {
-  const days = Math.abs(entry.daysUntil);
-  let label;
-  let stateClass = "";
-
-  if (entry.upcoming && days === 0) {
-    label = "сегодня!";
-    stateClass = "today";
-  } else if (entry.upcoming) {
-    label = `через ${days} ${plural(days, "день", "дня", "дней")}`;
-    stateClass = days <= 7 ? "soon" : "";
-  } else {
-    label = `${entry.daysAgo} ${plural(entry.daysAgo, "день", "дня", "дней")} назад`;
-  }
-
-  const classes = ["bday-item", entry.upcoming ? "upcoming" : "past", stateClass].filter(Boolean).join(" ");
-
-  return `<li class="${classes}">
-              <span class="who">
-                <strong>${escapeHtml(entry.player)}</strong>
-                <small>${entry.upcoming ? "исполнится" : "исполнилось"} ${entry.age} ${plural(
-                  entry.age,
-                  "год",
-                  "года",
-                  "лет",
-                )}</small>
-              </span>
-              <span class="when">
-                <span>${escapeHtml(entry.birthdayRaw)}</span>
-                <span class="in">${escapeHtml(label)}</span>
-              </span>
-            </li>`;
+function itemHtml({ player, age, daysUntil, date }) {
+  const label = daysUntil === 0 ? "сегодня!" : `через ${daysUntil} ${plural(daysUntil, "день", "дня", "дней")}`;
+  const state = daysUntil === 0 ? "today" : daysUntil <= 7 ? "soon" : "";
+  const ageLabel = daysUntil === 0 ? "исполнилось" : "исполнится";
+  return `<li class="bday-item upcoming ${state}">
+            <span class="who">
+              <strong>${escapeHtml(player)}</strong>
+              <small>${ageLabel} ${age} ${plural(age, "год", "года", "лет")}</small>
+            </span>
+            <span class="when"><span>${date}</span><span class="in">${label}</span></span>
+          </li>`;
 }
 
 export function initBirthdays({ roster, scheduler }) {
-  const upcomingList = $("#bday-upcoming");
-  const pastList = $("#bday-past");
-  const upcomingCount = $("#bday-upcoming-count");
-  const pastCount = $("#bday-past-count");
-
-  if (!upcomingList || !pastList) {
-    return null;
-  }
-
-  const entries = roster.filter((entry) => entry.birth);
-  if (!entries.length) {
-    upcomingList.innerHTML = '<li class="bday-item"><span class="who"><strong>Данные о днях рождения недоступны</strong></span></li>';
-    pastList.innerHTML = "";
-    setText(upcomingCount, "0");
-    setText(pastCount, "0");
-    return null;
-  }
+  const list = $("#bday-upcoming");
+  if (!list) return null;
 
   let lastDayNumber = null;
-
   function render(now) {
-    const todayNumber = moscowDayNumber(now);
-    const { year: currentYear } = moscowParts(now);
-    const birthdays = entries.map((entry) => buildEntry(entry, todayNumber, currentYear));
-
-    const upcomingEntries = birthdays.filter((entry) => entry.upcoming).sort((a, b) => a.daysUntil - b.daysUntil);
-    const pastEntries = birthdays.filter((entry) => !entry.upcoming).sort((a, b) => a.daysAgo - b.daysAgo);
-
-    upcomingList.innerHTML =
-      upcomingEntries.map(itemHtml).join("") ||
-      '<li class="bday-item"><span class="who"><strong>В ближайшее время дней рождения нет</strong></span></li>';
-    pastList.innerHTML =
-      pastEntries.map(itemHtml).join("") ||
-      '<li class="bday-item"><span class="who"><strong>Прошедших дней рождения пока нет</strong></span></li>';
-
-    setText(upcomingCount, upcomingEntries.length);
-    setText(pastCount, pastEntries.length);
-    lastDayNumber = todayNumber;
+    const { entries, range } = birthdayCalendar(roster, now);
+    setText($("#bday-range"), range);
+    list.innerHTML = entries.map(itemHtml).join("") || '<li>Данные о днях рождения недоступны</li>';
+    lastDayNumber = moscowDayNumber(now);
   }
 
   render(new Date());
