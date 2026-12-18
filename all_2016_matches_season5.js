@@ -3960,6 +3960,21 @@ window.tournamentMatchesData = [
     "status": 2
   },
   {
+    "id": 29909,
+    "homeTeam": "Арктика",
+    "awayTeam": "Марьино",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "date": "2026-12-18",
+    "time": "15:00",
+    "groupId": 404,
+    "tournamentId": 51,
+    "group": "Группа В (Второй этап)",
+    "tour": "1 тур",
+    "tournament": "2016 г.р. 26/27 (формат 4х4)",
+    "status": 2
+  },
+  {
     "id": 23727,
     "homeTeam": "Академия Михайлова (Новомосковск)",
     "awayTeam": "Локомотив - 2004",
@@ -4170,21 +4185,6 @@ window.tournamentMatchesData = [
     "status": 0
   },
   {
-    "id": 29909,
-    "homeTeam": "Арктика",
-    "awayTeam": "Марьино",
-    "homeGoals": null,
-    "awayGoals": null,
-    "date": "2026-12-19",
-    "time": "15:00",
-    "groupId": 404,
-    "tournamentId": 51,
-    "group": "Группа В (Второй этап)",
-    "tour": "1 тур",
-    "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
-  },
-  {
     "id": 29588,
     "homeTeam": "Гранит",
     "awayTeam": "Академия Петрова",
@@ -4203,8 +4203,8 @@ window.tournamentMatchesData = [
     "id": 29900,
     "homeTeam": "Академия Бирюкова",
     "awayTeam": "Центр",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 0,
+    "awayGoals": 0,
     "date": "2026-12-19",
     "time": "17:15",
     "groupId": 404,
@@ -4212,37 +4212,7 @@ window.tournamentMatchesData = [
     "group": "Группа В (Второй этап)",
     "tour": "1 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
-  },
-  {
-    "id": 23745,
-    "homeTeam": "ЦСКА",
-    "awayTeam": "Спартак",
-    "homeGoals": null,
-    "awayGoals": null,
-    "date": "2026-12-26",
-    "time": "",
-    "groupId": 309,
-    "tournamentId": 48,
-    "group": "Группа А",
-    "tour": "13 тур",
-    "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
-  },
-  {
-    "id": 23730,
-    "homeTeam": "Академия Михайлова (Новомосковск)",
-    "awayTeam": "Динамо",
-    "homeGoals": null,
-    "awayGoals": null,
-    "date": "2026-12-26",
-    "time": "",
-    "groupId": 309,
-    "tournamentId": 48,
-    "group": "Группа А",
-    "tour": "13 тур",
-    "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 23736,
@@ -4260,6 +4230,21 @@ window.tournamentMatchesData = [
     "status": 0
   },
   {
+    "id": 23745,
+    "homeTeam": "ЦСКА",
+    "awayTeam": "Спартак",
+    "homeGoals": null,
+    "awayGoals": null,
+    "date": "2026-12-26",
+    "time": "11:30",
+    "groupId": 309,
+    "tournamentId": 48,
+    "group": "Группа А",
+    "tour": "13 тур",
+    "tournament": "2016 г.р. 26/27 (формат 5х5)",
+    "status": 0
+  },
+  {
     "id": 23739,
     "homeTeam": "Академия Михайлова (Тула)",
     "awayTeam": "Крылья Советов",
@@ -4267,6 +4252,21 @@ window.tournamentMatchesData = [
     "awayGoals": null,
     "date": "2026-12-26",
     "time": "12:30",
+    "groupId": 309,
+    "tournamentId": 48,
+    "group": "Группа А",
+    "tour": "13 тур",
+    "tournament": "2016 г.р. 26/27 (формат 5х5)",
+    "status": 0
+  },
+  {
+    "id": 23730,
+    "homeTeam": "Академия Михайлова (Новомосковск)",
+    "awayTeam": "Динамо",
+    "homeGoals": null,
+    "awayGoals": null,
+    "date": "2026-12-26",
+    "time": "12:45",
     "groupId": 309,
     "tournamentId": 48,
     "group": "Группа А",

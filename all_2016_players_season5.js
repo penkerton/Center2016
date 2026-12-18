@@ -6804,15 +6804,6 @@ window.playerGoalsData = [
     "goals": 2
   },
   {
-    "player": "Назар Юсупов",
-    "playerId": 13651,
-    "group": "Группа В (Второй этап)",
-    "team": "Метеор",
-    "role": "Н",
-    "games": 2,
-    "goals": 2
-  },
-  {
     "player": "Нил Хасянов",
     "playerId": 11197,
     "group": "Группа А",
