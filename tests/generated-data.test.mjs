@@ -96,3 +96,25 @@ test("модель страницы и таблица сходятся с выг
   ).length;
   assert.equal(ownRow.games, ownPlayed, "число игр своей команды не совпадает с матчами");
 });
+
+test("карточки игроков ведут только на ФХМ", () => {
+  globalThis.window = { siteData, playerGoalsData, tournamentMatchesData };
+  const { players } = readSiteData();
+  for (const player of players) assert.match(player.profileUrl, /^https:\/\/fhmoscow\.com\/player\/[1-9]\d*$/);
+});
+
+test("таблица и матрица используют команды и матчи выбранного этапа", () => {
+  globalThis.window = { siteData, playerGoalsData, tournamentMatchesData };
+  const { stages, primary } = readSiteData();
+  assert.equal(stages.at(-1).groupId, primary.groupId);
+  assert.equal(new Set(stages.map(stage => stage.stageId)).size, stages.length);
+  for (const stage of stages) {
+    assert.ok(stage.teams.some(team => team.id === siteData.ownTeam.id));
+    assert.ok(stage.matches.length > 0);
+    const names = new Set(stage.teams.map(team => team.name));
+    for (const match of stage.matches) {
+      assert.equal(match.groupId, stage.groupId);
+      assert.ok(names.has(match.home) && names.has(match.away));
+    }
+  }
+});

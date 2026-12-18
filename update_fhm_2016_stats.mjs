@@ -217,6 +217,7 @@ function extractPlayerRows(players, groupName, teamName) {
 
     rows.push({
       player: String(player?.fullName ?? ""),
+      playerId: Number(String(player?.url ?? "").match(/^\/player\/([1-9]\d*)$/)?.[1]) || null,
       group: groupName,
       team: teamName,
       role: String(player?.role ?? "").trim(),
@@ -310,7 +311,7 @@ function sanitizeRows(rows) {
       continue;
     }
 
-    cleaned.push({ player, group, team, role, games, goals });
+    cleaned.push({ player, playerId: row.playerId, group, team, role, games, goals });
   }
 
   const validRatio = rows.length > 0 ? cleaned.length / rows.length : 0;
@@ -482,17 +483,7 @@ async function main() {
       return selectGroups(toArray(groups), target.groupNames, item.name);
     }
 
-    // В календаре сохраняем прошедшие этапы, в таблице и составах — только текущий.
-    for (const previous of regularStages.slice(0, -1)) {
-      for (const group of await groupsForStage(previous)) {
-        previousGroups.push({
-          tournamentId, tournamentName: tournament.name, stageId: Number(previous.id),
-          groupId: Number(group.id), groupName: group.name,
-        });
-      }
-    }
-
-    for (const group of await groupsForStage(stage)) {
+    async function loadGroup(stage, group) {
       const groupTeams = toArray(
         await invokeFhmPost(`${SOURCE_SITE}/api/filter/team`, {
           group: Number(group.id),
@@ -518,6 +509,18 @@ async function main() {
         competition.own = true;
       }
 
+      return { competition, groupTeams };
+    }
+
+    for (const previous of regularStages.slice(0, -1)) {
+      for (const group of await groupsForStage(previous)) {
+        const { competition } = await loadGroup(previous, group);
+        previousGroups.push(competition);
+      }
+    }
+
+    for (const group of await groupsForStage(stage)) {
+      const { competition, groupTeams } = await loadGroup(stage, group);
       competitions.push(competition);
 
       for (const team of groupTeams) {
@@ -669,6 +672,7 @@ async function main() {
           stage: primaryCompetition.stageName,
         },
         competitions,
+        previousStages: previousGroups.filter((group) => group.own && group.tournamentId === primaryCompetition.tournamentId),
         roster,
       },
       null,

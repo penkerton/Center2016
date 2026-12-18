@@ -26,6 +26,8 @@ function normalizePlayer(item) {
   }
   return {
     player,
+    profileUrl: Number.isSafeInteger(item.playerId) && item.playerId > 0
+      ? `https://fhmoscow.com/player/${item.playerId}` : null,
     group: String(item?.group ?? "").trim(),
     team,
     role: String(item?.role ?? "").trim(),
@@ -101,7 +103,11 @@ export function readSiteData() {
   const roster = (Array.isArray(meta?.roster) ? meta.roster : []).map(normalizeRosterEntry).filter(Boolean);
 
   const ownMatches = ownTeamName ? matches.filter((match) => match.home === ownTeamName || match.away === ownTeamName) : [];
-  const groupMatches = primary ? matches.filter((match) => match.groupId === Number(primary.groupId)) : [];
+  const stages = [...(meta?.previousStages ?? []), primary].filter(Boolean).map((stage) => ({
+    ...stage,
+    matches: matches.filter((match) => match.groupId === Number(stage.groupId) && match.tournamentId === Number(stage.tournamentId)),
+  }));
+  const groupMatches = stages.at(-1)?.matches ?? [];
 
   return {
     meta,
@@ -111,6 +117,7 @@ export function readSiteData() {
     players,
     matches,
     ownMatches,
+    stages,
     groupMatches,
     roster,
     ready: Boolean(meta && ownTeamName && players.length),

@@ -36,20 +36,35 @@ function start() {
     initDashboard({ metrics, rows });
 
     const seasonLabel = data.meta?.season?.label ?? "";
-    const matrix = initH2hMatrix({
-      rows,
-      matches: data.groupMatches,
-      caption: ["Матрица очных встреч", data.primary?.groupName, data.meta?.season?.yearLabel]
-        .filter(Boolean)
-        .join(", "),
-    });
-    initStandingsTable({
-      rows,
-      ownTeamName: data.ownTeamName,
-      caption: ["Турнирная таблица", data.primary?.groupName, data.meta?.season?.yearLabel, data.primary?.stageName]
-        .filter(Boolean)
-        .join(", "),
-    });
+    const stageSwitch = $("#stage-switch");
+    let table;
+    let matrix;
+    function selectStage(index) {
+      const stage = data.stages[index];
+      if (!stage) return;
+      const stageRows = stage.groupId === data.primary.groupId ? rows : computeStandings(stage.teams, stage.matches);
+      const label = [stage.groupName, stage.stageName, data.meta.season.yearLabel].filter(Boolean).join(", ");
+      const caption = `Турнирная таблица, ${label}`;
+      if (table) table.update(stageRows, caption);
+      else table = initStandingsTable({ rows: stageRows, ownTeamName: data.ownTeamName, caption });
+      matrix = initH2hMatrix({ rows: stageRows, matches: stage.matches, caption: `Матрица очных встреч, ${label}` });
+      if (!$("#standings-panel-matrix").hidden) matrix.render();
+      stageSwitch?.querySelectorAll("button").forEach((button, i) => {
+        button.setAttribute("aria-pressed", String(i === index));
+      });
+    }
+    if (stageSwitch && data.stages.length > 1) {
+      data.stages.forEach((stage, index) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "standings-tab";
+        button.textContent = ["Этап I", "Этап II"][index] ?? stage.stageName;
+        button.addEventListener("click", () => selectStage(index));
+        stageSwitch.append(button);
+      });
+      stageSwitch.hidden = false;
+    }
+    selectStage(data.stages.length - 1);
     initMatches({
       ownMatches: data.ownMatches,
       ownTeamName: data.ownTeamName,
@@ -65,7 +80,7 @@ function start() {
     initTabs($("#standings"), {
       onChange: (index) => {
         if (index === 1) {
-          matrix.render();
+          matrix?.render();
         }
       },
     });

@@ -566,6 +566,13 @@
         transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
       }
 
+      #stage-switch[hidden] { display: none; }
+      #stage-switch { margin-inline-end: 12px; }
+      #goals-table tr:has(a.player-name) { cursor: pointer; }
+      #goals-table a.player-name { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--muted); }
+      #goals-table tr:hover a.player-name, #goals-table a.player-name:focus-visible { color: var(--ice); }
+
+      .standings-tab[aria-pressed="true"],
       .standings-tab[aria-selected="true"] {
         border-color: color-mix(in srgb, var(--ice) 34%, transparent);
         background: linear-gradient(120deg, color-mix(in srgb, var(--accent) 26%, transparent), color-mix(in srgb, var(--ice) 14%, transparent));

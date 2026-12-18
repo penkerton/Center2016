@@ -74,6 +74,11 @@ export function initStats({ players, caption = "" }) {
     return null;
   }
 
+  tableBody.addEventListener("click", (event) => {
+    if (event.target.closest("a") || window.getSelection()?.toString()) return;
+    event.target.closest("tr")?.querySelector("a.player-name")?.click();
+  });
+
   const rankedPlayers = [...players]
     .sort((a, b) => b.goals - a.goals || b.games - a.games || a.player.localeCompare(b.player, "ru"))
     .map((item, index) => ({
@@ -157,10 +162,14 @@ export function initStats({ players, caption = "" }) {
     tableBody.innerHTML = pageItems
       .map((item) => {
         const role = roleLabel(item.role);
+        const name = highlightName(item.player, query);
+        const playerName = item.profileUrl
+          ? `<a class="player-name" href="${escapeHtml(item.profileUrl)}" target="_blank" rel="noopener noreferrer">${name}</a>`
+          : `<span class="player-name">${name}</span>`;
         return `<tr>
                 <td class="num cell-place" data-label="Место"><span class="rank">${item.position}</span></td>
                 <td class="cell-player" data-label="Игрок">
-                  <span class="player-name">${highlightName(item.player, query)}</span>
+                  ${playerName}
                   <span class="player-sub"><span class="player-team">${escapeHtml(item.team)}</span>${
                     role ? `<span class="player-role">${escapeHtml(role.short)}</span>` : ""
                   }</span>

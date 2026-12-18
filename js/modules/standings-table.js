@@ -20,7 +20,8 @@ export function initStandingsTable({ rows, ownTeamName, caption = "" }) {
   const tbody = $("tbody", table);
   const headCells = $$("thead th", table);
   const labels = headCells.map((th) => th.textContent.trim());
-  const places = new Map(rows.map((row, index) => [row.name, index + 1]));
+  const rankTeams = () => new Map(rows.map((row, index) => [row.name, index + 1]));
+  let places = rankTeams();
 
   let sort = { key: "", direction: 1 };
 
@@ -97,5 +98,11 @@ export function initStandingsTable({ rows, ownTeamName, caption = "" }) {
 
   render();
 
-  return { render };
+  function update(nextRows, nextCaption) {
+    rows = nextRows;
+    places = rankTeams();
+    if (captionNode) captionNode.textContent = nextCaption;
+    render();
+  }
+  return { render, update };
 }

@@ -1,5 +1,5 @@
 window.siteData = {
-  "generatedAt": "2026-12-11T05:03:01.664Z",
+  "generatedAt": "2026-12-18T09:15:48.743Z",
   "seasonId": 5,
   "source": {
     "label": "Федерация хоккея Москвы",
@@ -15,16 +15,16 @@ window.siteData = {
     "label": "2026/2027",
     "yearLabel": "2016 г.р.",
     "format": "4×4",
-    "stage": "Первый этап"
+    "stage": "Второй этап"
   },
   "competitions": [
     {
       "tournamentId": 51,
       "tournamentName": "2016 г.р. 26/27 (формат 4х4)",
-      "stageId": 93,
-      "stageName": "Первый этап",
-      "groupId": 312,
-      "groupName": "Группа Б",
+      "stageId": 125,
+      "stageName": "Второй этап",
+      "groupId": 401,
+      "groupName": "Группа Б (Второй этап)",
       "yearLabel": "2016 г.р.",
       "code": "26/27",
       "label": "2026/2027",
@@ -80,12 +80,12 @@ window.siteData = {
           "name": "Русь"
         },
         {
-          "id": 588,
-          "name": "Рыцари"
-        },
-        {
           "id": 584,
           "name": "Рязань - ВДВ"
+        },
+        {
+          "id": 601,
+          "name": "Северная звезда"
         },
         {
           "id": 589,
@@ -96,10 +96,10 @@ window.siteData = {
     {
       "tournamentId": 51,
       "tournamentName": "2016 г.р. 26/27 (формат 4х4)",
-      "stageId": 93,
-      "stageName": "Первый этап",
-      "groupId": 315,
-      "groupName": "Группа В",
+      "stageId": 125,
+      "stageName": "Второй этап",
+      "groupId": 404,
+      "groupName": "Группа В (Второй этап)",
       "yearLabel": "2016 г.р.",
       "code": "26/27",
       "label": "2026/2027",
@@ -135,8 +135,8 @@ window.siteData = {
           "name": "Пингвины"
         },
         {
-          "id": 601,
-          "name": "Северная звезда"
+          "id": 588,
+          "name": "Рыцари"
         },
         {
           "id": 608,
@@ -224,6 +224,79 @@ window.siteData = {
         {
           "id": 571,
           "name": "ЦСКА"
+        }
+      ]
+    }
+  ],
+  "previousStages": [
+    {
+      "tournamentId": 51,
+      "tournamentName": "2016 г.р. 26/27 (формат 4х4)",
+      "stageId": 93,
+      "stageName": "Первый этап",
+      "groupId": 315,
+      "groupName": "Группа В",
+      "yearLabel": "2016 г.р.",
+      "code": "26/27",
+      "label": "2026/2027",
+      "format": "4×4",
+      "own": true,
+      "teams": [
+        {
+          "id": 813,
+          "name": "Академия Бирюкова"
+        },
+        {
+          "id": 810,
+          "name": "Арктика"
+        },
+        {
+          "id": 605,
+          "name": "Буран Москва"
+        },
+        {
+          "id": 600,
+          "name": "Вымпел"
+        },
+        {
+          "id": 598,
+          "name": "Марьино"
+        },
+        {
+          "id": 597,
+          "name": "Метеор"
+        },
+        {
+          "id": 603,
+          "name": "Пингвины"
+        },
+        {
+          "id": 601,
+          "name": "Северная звезда"
+        },
+        {
+          "id": 608,
+          "name": "Серебряные акулы"
+        },
+        {
+          "id": 606,
+          "name": "Синяя птица"
+        },
+        {
+          "id": 602,
+          "name": "Созвездие"
+        },
+        {
+          "id": 816,
+          "name": "Сталкер"
+        },
+        {
+          "id": 604,
+          "name": "Центр"
+        },
+        {
+          "id": 599,
+          "name": "Янтарь"
         }
       ]
     }
@@ -338,6 +411,12 @@ window.siteData = {
       "dateOfBirth": "07.05.2016"
     },
     {
+      "player": "Илья Тагильцев",
+      "role": "Н",
+      "number": 54,
+      "dateOfBirth": "02.04.2016"
+    },
+    {
       "player": "Ильяс Айнетдинов",
       "role": "Н",
       "number": 3,
@@ -374,6 +453,18 @@ window.siteData = {
       "dateOfBirth": "23.05.2016"
     },
     {
+      "player": "Михаил Тарасов",
+      "role": "В",
+      "number": 33,
+      "dateOfBirth": "25.01.2017"
+    },
+    {
+      "player": "Никита Саухин",
+      "role": "В",
+      "number": 74,
+      "dateOfBirth": "05.08.2016"
+    },
+    {
       "player": "Павел Крезо",
       "role": "Н",
       "number": 55,
@@ -402,12 +493,6 @@ window.siteData = {
       "role": "Н",
       "number": 21,
       "dateOfBirth": "21.09.2017"
-    },
-    {
-      "player": "Тихон Коркин",
-      "role": "В",
-      "number": 11,
-      "dateOfBirth": "11.08.2016"
     },
     {
       "player": "Фёдор Квасов",
