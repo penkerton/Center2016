@@ -3978,8 +3978,8 @@ window.tournamentMatchesData = [
     "id": 23727,
     "homeTeam": "Академия Михайлова (Новомосковск)",
     "awayTeam": "Локомотив - 2004",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 4,
+    "awayGoals": 6,
     "date": "2026-12-19",
     "time": "09:30",
     "groupId": 309,
@@ -3987,14 +3987,14 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "12 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 29585,
     "homeTeam": "Северная звезда",
     "awayTeam": "Академия Харламова",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 13,
+    "awayGoals": 18,
     "date": "2026-12-19",
     "time": "10:00",
     "groupId": 401,
@@ -4002,14 +4002,14 @@ window.tournamentMatchesData = [
     "group": "Группа Б (Второй этап)",
     "tour": "1 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 29906,
     "homeTeam": "Серебряные акулы",
     "awayTeam": "Вымпел",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 10,
+    "awayGoals": 20,
     "date": "2026-12-19",
     "time": "10:00",
     "groupId": 404,
@@ -4017,14 +4017,14 @@ window.tournamentMatchesData = [
     "group": "Группа В (Второй этап)",
     "tour": "1 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 29903,
     "homeTeam": "Синяя птица",
     "awayTeam": "Янтарь",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 14,
+    "awayGoals": 14,
     "date": "2026-12-19",
     "time": "10:30",
     "groupId": 404,
@@ -4032,14 +4032,14 @@ window.tournamentMatchesData = [
     "group": "Группа В (Второй этап)",
     "tour": "1 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 29897,
     "homeTeam": "Сталкер",
     "awayTeam": "Метеор",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 16,
+    "awayGoals": 20,
     "date": "2026-12-19",
     "time": "10:30",
     "groupId": 404,
@@ -4047,14 +4047,14 @@ window.tournamentMatchesData = [
     "group": "Группа В (Второй этап)",
     "tour": "1 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 29582,
     "homeTeam": "Витязь (Подольск)",
     "awayTeam": "Белые медведи",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 11,
+    "awayGoals": 23,
     "date": "2026-12-19",
     "time": "11:00",
     "groupId": 401,
@@ -4062,14 +4062,14 @@ window.tournamentMatchesData = [
     "group": "Группа Б (Второй этап)",
     "tour": "1 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 29912,
     "homeTeam": "Пингвины",
     "awayTeam": "Созвездие",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 14,
+    "awayGoals": 18,
     "date": "2026-12-19",
     "time": "11:00",
     "groupId": 404,
@@ -4077,14 +4077,14 @@ window.tournamentMatchesData = [
     "group": "Группа В (Второй этап)",
     "tour": "1 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 23715,
     "homeTeam": "Красная машина Юниор",
     "awayTeam": "ЦСКА",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 3,
+    "awayGoals": 10,
     "date": "2026-12-19",
     "time": "11:00",
     "groupId": 309,
@@ -4092,14 +4092,14 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "12 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 29597,
     "homeTeam": "Балашиха",
     "awayTeam": "Снежные барсы",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 13,
+    "awayGoals": 19,
     "date": "2026-12-19",
     "time": "11:15",
     "groupId": 401,
@@ -4107,14 +4107,14 @@ window.tournamentMatchesData = [
     "group": "Группа Б (Второй этап)",
     "tour": "1 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 29591,
     "homeTeam": "Рязань - ВДВ",
     "awayTeam": "Арена Плей Трактор (Юг)",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 10,
+    "awayGoals": 23,
     "date": "2026-12-19",
     "time": "12:00",
     "groupId": 401,
@@ -4122,14 +4122,14 @@ window.tournamentMatchesData = [
     "group": "Группа Б (Второй этап)",
     "tour": "1 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 29594,
     "homeTeam": "Запад - Ястребы",
     "awayTeam": "Олимпийская деревня - 80",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 12,
+    "awayGoals": 17,
     "date": "2026-12-19",
     "time": "12:30",
     "groupId": 401,
@@ -4137,14 +4137,14 @@ window.tournamentMatchesData = [
     "group": "Группа Б (Второй этап)",
     "tour": "1 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
+    "status": 1
   },
   {
     "id": 29600,
     "homeTeam": "Динамо - Солнцево",
     "awayTeam": "Красная машина Атлант",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 4,
+    "awayGoals": 4,
     "date": "2026-12-19",
     "time": "12:45",
     "groupId": 401,
@@ -4152,14 +4152,14 @@ window.tournamentMatchesData = [
     "group": "Группа Б (Второй этап)",
     "tour": "1 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
+    "status": 1
   },
   {
     "id": 23718,
     "homeTeam": "Крылья Советов",
     "awayTeam": "Локомотив",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 1,
+    "awayGoals": 5,
     "date": "2026-12-19",
     "time": "13:00",
     "groupId": 309,
@@ -4167,14 +4167,14 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "12 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
+    "status": 1
   },
   {
     "id": 23721,
     "homeTeam": "Арена Плей Трактор (Север)",
     "awayTeam": "Академия Михайлова (Тула)",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 1,
+    "awayGoals": 2,
     "date": "2026-12-19",
     "time": "13:30",
     "groupId": 309,
@@ -4182,7 +4182,7 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "12 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
+    "status": 1
   },
   {
     "id": 29588,
