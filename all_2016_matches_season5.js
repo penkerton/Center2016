@@ -4137,14 +4137,14 @@ window.tournamentMatchesData = [
     "group": "Группа Б (Второй этап)",
     "tour": "1 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 1
+    "status": 2
   },
   {
     "id": 29600,
     "homeTeam": "Динамо - Солнцево",
     "awayTeam": "Красная машина Атлант",
-    "homeGoals": 4,
-    "awayGoals": 4,
+    "homeGoals": 18,
+    "awayGoals": 10,
     "date": "2026-12-19",
     "time": "12:45",
     "groupId": 401,
@@ -4152,14 +4152,14 @@ window.tournamentMatchesData = [
     "group": "Группа Б (Второй этап)",
     "tour": "1 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 1
+    "status": 2
   },
   {
     "id": 23718,
     "homeTeam": "Крылья Советов",
     "awayTeam": "Локомотив",
-    "homeGoals": 1,
-    "awayGoals": 5,
+    "homeGoals": 3,
+    "awayGoals": 9,
     "date": "2026-12-19",
     "time": "13:00",
     "groupId": 309,
@@ -4167,14 +4167,14 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "12 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 1
+    "status": 2
   },
   {
     "id": 23721,
     "homeTeam": "Арена Плей Трактор (Север)",
     "awayTeam": "Академия Михайлова (Тула)",
-    "homeGoals": 1,
-    "awayGoals": 2,
+    "homeGoals": 3,
+    "awayGoals": 4,
     "date": "2026-12-19",
     "time": "13:30",
     "groupId": 309,
@@ -4182,14 +4182,14 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "12 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 1
+    "status": 2
   },
   {
     "id": 29588,
     "homeTeam": "Гранит",
     "awayTeam": "Академия Петрова",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 10,
+    "awayGoals": 40,
     "date": "2026-12-19",
     "time": "16:30",
     "groupId": 401,
@@ -4197,7 +4197,7 @@ window.tournamentMatchesData = [
     "group": "Группа Б (Второй этап)",
     "tour": "1 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 29900,
