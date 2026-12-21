@@ -909,6 +909,15 @@ window.playerGoalsData = [
     "goals": 18
   },
   {
+    "player": "Владимир Ликманов",
+    "playerId": 10308,
+    "group": "Группа В (Второй этап)",
+    "team": "Метеор",
+    "role": "Н",
+    "games": 13,
+    "goals": 18
+  },
+  {
     "player": "Ярослав Сарычихин",
     "playerId": 10986,
     "group": "Группа В (Второй этап)",
@@ -985,15 +994,6 @@ window.playerGoalsData = [
     "playerId": 10877,
     "group": "Группа В (Второй этап)",
     "team": "Янтарь",
-    "role": "Н",
-    "games": 13,
-    "goals": 17
-  },
-  {
-    "player": "Владимир Ликманов",
-    "playerId": 10308,
-    "group": "Группа В (Второй этап)",
-    "team": "Метеор",
     "role": "Н",
     "games": 13,
     "goals": 17
@@ -4320,15 +4320,6 @@ window.playerGoalsData = [
     "goals": 5
   },
   {
-    "player": "Богдан Киричук",
-    "playerId": 10307,
-    "group": "Группа В (Второй этап)",
-    "team": "Метеор",
-    "role": "З",
-    "games": 13,
-    "goals": 5
-  },
-  {
     "player": "Данир Хусяинов",
     "playerId": 10034,
     "group": "Группа В (Второй этап)",
@@ -4838,6 +4829,15 @@ window.playerGoalsData = [
     "group": "Группа В (Второй этап)",
     "team": "Серебряные акулы",
     "role": "Н",
+    "games": 13,
+    "goals": 4
+  },
+  {
+    "player": "Богдан Киричук",
+    "playerId": 10307,
+    "group": "Группа В (Второй этап)",
+    "team": "Метеор",
+    "role": "З",
     "games": 13,
     "goals": 4
   },
