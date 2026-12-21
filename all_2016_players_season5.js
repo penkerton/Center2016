@@ -369,6 +369,15 @@ window.playerGoalsData = [
     "goals": 25
   },
   {
+    "player": "Михаил Васьков",
+    "playerId": 10240,
+    "group": "Группа В (Второй этап)",
+    "team": "Сталкер",
+    "role": "Н",
+    "games": 13,
+    "goals": 25
+  },
+  {
     "player": "Федор Блинов",
     "playerId": 10434,
     "group": "Группа Б (Второй этап)",
@@ -393,15 +402,6 @@ window.playerGoalsData = [
     "team": "Академия Петрова",
     "role": "Н",
     "games": 14,
-    "goals": 24
-  },
-  {
-    "player": "Михаил Васьков",
-    "playerId": 10240,
-    "group": "Группа В (Второй этап)",
-    "team": "Сталкер",
-    "role": "Н",
-    "games": 13,
     "goals": 24
   },
   {
@@ -873,6 +873,15 @@ window.playerGoalsData = [
     "goals": 19
   },
   {
+    "player": "Петр Малахов",
+    "playerId": 10901,
+    "group": "Группа Б (Второй этап)",
+    "team": "Олимпийская деревня - 80",
+    "role": "Н",
+    "games": 17,
+    "goals": 18
+  },
+  {
     "player": "Павел Крезо",
     "playerId": 13545,
     "group": "Группа В (Второй этап)",
@@ -943,15 +952,6 @@ window.playerGoalsData = [
     "role": "Н",
     "games": 11,
     "goals": 18
-  },
-  {
-    "player": "Петр Малахов",
-    "playerId": 10901,
-    "group": "Группа Б (Второй этап)",
-    "team": "Олимпийская деревня - 80",
-    "role": "Н",
-    "games": 17,
-    "goals": 17
   },
   {
     "player": "Павел Лисовский",
@@ -1332,15 +1332,6 @@ window.playerGoalsData = [
     "goals": 15
   },
   {
-    "player": "Руслан Кормушин",
-    "playerId": 10246,
-    "group": "Группа Б (Второй этап)",
-    "team": "Белые медведи",
-    "role": "Н",
-    "games": 11,
-    "goals": 15
-  },
-  {
     "player": "Борис Романюк",
     "playerId": 10552,
     "group": "Группа Б (Второй этап)",
@@ -1410,6 +1401,15 @@ window.playerGoalsData = [
     "team": "Арена Плей Трактор (Юг)",
     "role": "З",
     "games": 15,
+    "goals": 14
+  },
+  {
+    "player": "Алексей Леман",
+    "playerId": 10767,
+    "group": "Группа Б (Второй этап)",
+    "team": "Динамо - Солнцево",
+    "role": "Н",
+    "games": 14,
     "goals": 14
   },
   {
@@ -1512,6 +1512,15 @@ window.playerGoalsData = [
     "goals": 14
   },
   {
+    "player": "Руслан Кормушин",
+    "playerId": 10246,
+    "group": "Группа Б (Второй этап)",
+    "team": "Белые медведи",
+    "role": "Н",
+    "games": 11,
+    "goals": 14
+  },
+  {
     "player": "Арсений Джуромский",
     "playerId": 11406,
     "group": "Группа В (Второй этап)",
@@ -1570,15 +1579,6 @@ window.playerGoalsData = [
     "playerId": 11285,
     "group": "Группа В (Второй этап)",
     "team": "Центр",
-    "role": "Н",
-    "games": 14,
-    "goals": 13
-  },
-  {
-    "player": "Алексей Леман",
-    "playerId": 10767,
-    "group": "Группа Б (Второй этап)",
-    "team": "Динамо - Солнцево",
     "role": "Н",
     "games": 14,
     "goals": 13
@@ -1791,21 +1791,21 @@ window.playerGoalsData = [
     "goals": 12
   },
   {
+    "player": "Фёдор Калаев",
+    "playerId": 13857,
+    "group": "Группа В (Второй этап)",
+    "team": "Созвездие",
+    "role": "Н",
+    "games": 13,
+    "goals": 12
+  },
+  {
     "player": "Федор Кудряшов",
     "playerId": 15981,
     "group": "Группа В (Второй этап)",
     "team": "Янтарь",
     "role": "Н",
     "games": 13,
-    "goals": 12
-  },
-  {
-    "player": "Валерия Баранова",
-    "playerId": 1138,
-    "group": "Группа Б (Второй этап)",
-    "team": "Северная звезда",
-    "role": "З",
-    "games": 12,
     "goals": 12
   },
   {
@@ -1851,15 +1851,6 @@ window.playerGoalsData = [
     "team": "Арктика",
     "role": "Н",
     "games": 10,
-    "goals": 12
-  },
-  {
-    "player": "Илья Давыдов",
-    "playerId": 11906,
-    "group": "Группа Б (Второй этап)",
-    "team": "Динамо - Солнцево",
-    "role": "Н",
-    "games": 9,
     "goals": 12
   },
   {
@@ -2016,24 +2007,6 @@ window.playerGoalsData = [
     "goals": 11
   },
   {
-    "player": "Артём Антоненко",
-    "playerId": 13855,
-    "group": "Группа В (Второй этап)",
-    "team": "Созвездие",
-    "role": "З",
-    "games": 13,
-    "goals": 11
-  },
-  {
-    "player": "Артемий Овсянников",
-    "playerId": 12208,
-    "group": "Группа В (Второй этап)",
-    "team": "Сталкер",
-    "role": "Н",
-    "games": 13,
-    "goals": 11
-  },
-  {
     "player": "Всеволод Носков",
     "playerId": 10768,
     "group": "Группа В (Второй этап)",
@@ -2106,21 +2079,21 @@ window.playerGoalsData = [
     "goals": 11
   },
   {
-    "player": "Фёдор Калаев",
-    "playerId": 13857,
-    "group": "Группа В (Второй этап)",
-    "team": "Созвездие",
-    "role": "Н",
-    "games": 13,
-    "goals": 11
-  },
-  {
     "player": "Федор Яковлев",
     "playerId": 11077,
     "group": "Группа В (Второй этап)",
     "team": "Синяя птица",
     "role": "З",
     "games": 13,
+    "goals": 11
+  },
+  {
+    "player": "Валерия Баранова",
+    "playerId": 1138,
+    "group": "Группа Б (Второй этап)",
+    "team": "Северная звезда",
+    "role": "З",
+    "games": 12,
     "goals": 11
   },
   {
@@ -2178,6 +2151,15 @@ window.playerGoalsData = [
     "goals": 11
   },
   {
+    "player": "Илья Давыдов",
+    "playerId": 11906,
+    "group": "Группа Б (Второй этап)",
+    "team": "Динамо - Солнцево",
+    "role": "Н",
+    "games": 9,
+    "goals": 11
+  },
+  {
     "player": "Ленар Хайруллин",
     "playerId": 13394,
     "group": "Группа В (Второй этап)",
@@ -2212,6 +2194,15 @@ window.playerGoalsData = [
     "role": "Н",
     "games": 7,
     "goals": 11
+  },
+  {
+    "player": "Платон Гудзенко",
+    "playerId": 10894,
+    "group": "Группа Б (Второй этап)",
+    "team": "Олимпийская деревня - 80",
+    "role": "Н",
+    "games": 17,
+    "goals": 10
   },
   {
     "player": "Александр Черкашин",
@@ -2313,6 +2304,24 @@ window.playerGoalsData = [
     "goals": 10
   },
   {
+    "player": "Артём Антоненко",
+    "playerId": 13855,
+    "group": "Группа В (Второй этап)",
+    "team": "Созвездие",
+    "role": "З",
+    "games": 13,
+    "goals": 10
+  },
+  {
+    "player": "Артемий Овсянников",
+    "playerId": 12208,
+    "group": "Группа В (Второй этап)",
+    "team": "Сталкер",
+    "role": "Н",
+    "games": 13,
+    "goals": 10
+  },
+  {
     "player": "Иван Кахерский",
     "playerId": 10848,
     "group": "Группа Б (Второй этап)",
@@ -2403,6 +2412,15 @@ window.playerGoalsData = [
     "goals": 10
   },
   {
+    "player": "Назар Теске",
+    "playerId": 10540,
+    "group": "Группа Б (Второй этап)",
+    "team": "Северная звезда",
+    "role": "Н",
+    "games": 12,
+    "goals": 10
+  },
+  {
     "player": "Тимур Рахимов",
     "playerId": 10373,
     "group": "Группа Б (Второй этап)",
@@ -2475,15 +2493,6 @@ window.playerGoalsData = [
     "goals": 9
   },
   {
-    "player": "Платон Гудзенко",
-    "playerId": 10894,
-    "group": "Группа Б (Второй этап)",
-    "team": "Олимпийская деревня - 80",
-    "role": "Н",
-    "games": 17,
-    "goals": 9
-  },
-  {
     "player": "Севастьян Ефремов",
     "playerId": 10896,
     "group": "Группа Б (Второй этап)",
@@ -2498,15 +2507,6 @@ window.playerGoalsData = [
     "group": "Группа В (Второй этап)",
     "team": "Центр",
     "role": "Н",
-    "games": 15,
-    "goals": 9
-  },
-  {
-    "player": "Илья Гребнев",
-    "playerId": 10447,
-    "group": "Группа Б (Второй этап)",
-    "team": "Снежные барсы",
-    "role": "З",
     "games": 15,
     "goals": 9
   },
@@ -2718,15 +2718,6 @@ window.playerGoalsData = [
     "goals": 9
   },
   {
-    "player": "Назар Теске",
-    "playerId": 10540,
-    "group": "Группа Б (Второй этап)",
-    "team": "Северная звезда",
-    "role": "Н",
-    "games": 12,
-    "goals": 9
-  },
-  {
     "player": "Петр Хамазюк",
     "playerId": 11262,
     "group": "Группа В (Второй этап)",
@@ -2835,20 +2826,20 @@ window.playerGoalsData = [
     "goals": 8
   },
   {
-    "player": "Амин Алимов",
-    "playerId": 11250,
-    "group": "Группа Б (Второй этап)",
-    "team": "Олимпийская деревня - 80",
-    "role": "З",
-    "games": 15,
-    "goals": 8
-  },
-  {
     "player": "Артем Гришин",
     "playerId": 10376,
     "group": "Группа Б (Второй этап)",
     "team": "Запад - Ястребы",
     "role": "Н",
+    "games": 15,
+    "goals": 8
+  },
+  {
+    "player": "Илья Гребнев",
+    "playerId": 10447,
+    "group": "Группа Б (Второй этап)",
+    "team": "Снежные барсы",
+    "role": "З",
     "games": 15,
     "goals": 8
   },
@@ -3183,6 +3174,15 @@ window.playerGoalsData = [
     "team": "Олимпийская деревня - 80",
     "role": "Н",
     "games": 16,
+    "goals": 7
+  },
+  {
+    "player": "Амин Алимов",
+    "playerId": 11250,
+    "group": "Группа Б (Второй этап)",
+    "team": "Олимпийская деревня - 80",
+    "role": "З",
+    "games": 15,
     "goals": 7
   },
   {
@@ -3618,26 +3618,8 @@ window.playerGoalsData = [
     "goals": 7
   },
   {
-    "player": "Нил Хасянов",
-    "playerId": 11197,
-    "group": "Группа А",
-    "team": "ЦСКА",
-    "role": "Н",
-    "games": 3,
-    "goals": 7
-  },
-  {
     "player": "Алексей Дроняев",
     "playerId": 10880,
-    "group": "Группа Б (Второй этап)",
-    "team": "Олимпийская деревня - 80",
-    "role": "Н",
-    "games": 16,
-    "goals": 6
-  },
-  {
-    "player": "Роман Чайко",
-    "playerId": 10890,
     "group": "Группа Б (Второй этап)",
     "team": "Олимпийская деревня - 80",
     "role": "Н",
@@ -4122,6 +4104,15 @@ window.playerGoalsData = [
     "goals": 6
   },
   {
+    "player": "Нил Хасянов",
+    "playerId": 11197,
+    "group": "Группа А",
+    "team": "ЦСКА",
+    "role": "Н",
+    "games": 3,
+    "goals": 6
+  },
+  {
     "player": "Тихон Кобзев",
     "playerId": 10474,
     "group": "Группа Б (Второй этап)",
@@ -4137,6 +4128,15 @@ window.playerGoalsData = [
     "team": "Олимпийская деревня - 80",
     "role": "З",
     "games": 17,
+    "goals": 5
+  },
+  {
+    "player": "Роман Чайко",
+    "playerId": 10890,
+    "group": "Группа Б (Второй этап)",
+    "team": "Олимпийская деревня - 80",
+    "role": "Н",
+    "games": 16,
     "goals": 5
   },
   {
@@ -4424,6 +4424,15 @@ window.playerGoalsData = [
     "group": "Группа А",
     "team": "Авангард",
     "role": "Н",
+    "games": 12,
+    "goals": 5
+  },
+  {
+    "player": "Илья Анохин",
+    "playerId": 10510,
+    "group": "Группа А",
+    "team": "ЦСКА",
+    "role": "З",
     "games": 12,
     "goals": 5
   },
@@ -4901,15 +4910,6 @@ window.playerGoalsData = [
     "group": "Группа В (Второй этап)",
     "team": "Метеор",
     "role": "Н",
-    "games": 12,
-    "goals": 4
-  },
-  {
-    "player": "Илья Анохин",
-    "playerId": 10510,
-    "group": "Группа А",
-    "team": "ЦСКА",
-    "role": "З",
     "games": 12,
     "goals": 4
   },
@@ -6129,6 +6129,15 @@ window.playerGoalsData = [
     "goals": 3
   },
   {
+    "player": "Максим Бирюков",
+    "playerId": 10347,
+    "group": "Группа Б (Второй этап)",
+    "team": "Снежные барсы",
+    "role": "Н",
+    "games": 1,
+    "goals": 3
+  },
+  {
     "player": "Александра Кривцова",
     "playerId": 56,
     "group": "Группа Б (Второй этап)",
@@ -6903,15 +6912,6 @@ window.playerGoalsData = [
     "goals": 2
   },
   {
-    "player": "Андрей Евдан",
-    "playerId": 11187,
-    "group": "Группа А",
-    "team": "ЦСКА",
-    "role": "Н",
-    "games": 6,
-    "goals": 2
-  },
-  {
     "player": "Владислав Чередниченко",
     "playerId": 13393,
     "group": "Группа В (Второй этап)",
@@ -6970,15 +6970,6 @@ window.playerGoalsData = [
     "playerId": 10992,
     "group": "Группа А",
     "team": "Авангард",
-    "role": "Н",
-    "games": 1,
-    "goals": 2
-  },
-  {
-    "player": "Максим Бирюков",
-    "playerId": 10347,
-    "group": "Группа Б (Второй этап)",
-    "team": "Снежные барсы",
     "role": "Н",
     "games": 1,
     "goals": 2
@@ -7758,6 +7749,15 @@ window.playerGoalsData = [
     "goals": 1
   },
   {
+    "player": "Герман Красилов",
+    "playerId": 10230,
+    "group": "Группа Б (Второй этап)",
+    "team": "Белые медведи",
+    "role": "З",
+    "games": 9,
+    "goals": 1
+  },
+  {
     "player": "Дмитрий Пронин",
     "playerId": 10073,
     "group": "Группа Б (Второй этап)",
@@ -7983,6 +7983,15 @@ window.playerGoalsData = [
     "goals": 1
   },
   {
+    "player": "Андрей Евдан",
+    "playerId": 11187,
+    "group": "Группа А",
+    "team": "ЦСКА",
+    "role": "Н",
+    "games": 6,
+    "goals": 1
+  },
+  {
     "player": "Гордей Тивольт",
     "playerId": 12729,
     "group": "Группа В (Второй этап)",
@@ -8203,6 +8212,15 @@ window.playerGoalsData = [
     "playerId": 10988,
     "group": "Группа В (Второй этап)",
     "team": "Буран Москва",
+    "role": "Н",
+    "games": 2,
+    "goals": 1
+  },
+  {
+    "player": "Иван Самойлов",
+    "playerId": 17414,
+    "group": "Группа А",
+    "team": "ЦСКА",
     "role": "Н",
     "games": 2,
     "goals": 1
@@ -9882,15 +9900,6 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
-    "player": "Герман Красилов",
-    "playerId": 10230,
-    "group": "Группа Б (Второй этап)",
-    "team": "Белые медведи",
-    "role": "З",
-    "games": 9,
-    "goals": 0
-  },
-  {
     "player": "Егор Зуйков",
     "playerId": 10940,
     "group": "Группа В (Второй этап)",
@@ -11012,15 +11021,6 @@ window.playerGoalsData = [
     "group": "Группа А",
     "team": "Академия Михайлова (Москва)",
     "role": "З",
-    "games": 2,
-    "goals": 0
-  },
-  {
-    "player": "Иван Самойлов",
-    "playerId": 17414,
-    "group": "Группа А",
-    "team": "ЦСКА",
-    "role": "Н",
     "games": 2,
     "goals": 0
   },
@@ -12191,6 +12191,15 @@ window.playerGoalsData = [
     "group": "Группа В (Второй этап)",
     "team": "Вымпел",
     "role": "Н",
+    "games": 0,
+    "goals": 0
+  },
+  {
+    "player": "Даниил Апкаликов",
+    "playerId": 13363,
+    "group": "Группа В (Второй этап)",
+    "team": "Буран Москва",
+    "role": "В",
     "games": 0,
     "goals": 0
   },
