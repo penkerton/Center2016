@@ -1269,6 +1269,15 @@ window.playerGoalsData = [
     "goals": 15
   },
   {
+    "player": "Фёдор Андреев",
+    "playerId": 12124,
+    "group": "Группа В (Второй этап)",
+    "team": "Созвездие",
+    "role": "Н",
+    "games": 14,
+    "goals": 15
+  },
+  {
     "player": "Даниил Рожков",
     "playerId": 11019,
     "group": "Группа Б (Второй этап)",
@@ -1424,15 +1433,6 @@ window.playerGoalsData = [
   {
     "player": "Генрих Лефтер",
     "playerId": 11098,
-    "group": "Группа В (Второй этап)",
-    "team": "Созвездие",
-    "role": "Н",
-    "games": 14,
-    "goals": 14
-  },
-  {
-    "player": "Фёдор Андреев",
-    "playerId": 12124,
     "group": "Группа В (Второй этап)",
     "team": "Созвездие",
     "role": "Н",
@@ -3123,6 +3123,15 @@ window.playerGoalsData = [
     "goals": 8
   },
   {
+    "player": "Сергей Кияненко",
+    "playerId": 12113,
+    "group": "Группа В (Второй этап)",
+    "team": "Созвездие",
+    "role": "З",
+    "games": 11,
+    "goals": 8
+  },
+  {
     "player": "Тимофей Алёхин",
     "playerId": 11463,
     "group": "Группа А",
@@ -3577,15 +3586,6 @@ window.playerGoalsData = [
     "playerId": 17151,
     "group": "Группа Б (Второй этап)",
     "team": "Балашиха",
-    "role": "З",
-    "games": 11,
-    "goals": 7
-  },
-  {
-    "player": "Сергей Кияненко",
-    "playerId": 12113,
-    "group": "Группа В (Второй этап)",
-    "team": "Созвездие",
     "role": "З",
     "games": 11,
     "goals": 7
@@ -4757,15 +4757,6 @@ window.playerGoalsData = [
     "group": "Группа В (Второй этап)",
     "team": "Рыцари",
     "role": "Н",
-    "games": 14,
-    "goals": 4
-  },
-  {
-    "player": "Вадим Климков",
-    "playerId": 11083,
-    "group": "Группа В (Второй этап)",
-    "team": "Созвездие",
-    "role": "З",
     "games": 14,
     "goals": 4
   },
@@ -6171,6 +6162,15 @@ window.playerGoalsData = [
     "team": "Витязь (Подольск)",
     "role": "Н",
     "games": 15,
+    "goals": 2
+  },
+  {
+    "player": "Вадим Климков",
+    "playerId": 11083,
+    "group": "Группа В (Второй этап)",
+    "team": "Созвездие",
+    "role": "З",
+    "games": 14,
     "goals": 2
   },
   {
@@ -12096,6 +12096,15 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Вячеслав Клюкин",
+    "playerId": 10832,
+    "group": "Группа Б (Второй этап)",
+    "team": "Гранит",
+    "role": "З",
+    "games": 0,
+    "goals": 0
+  },
+  {
     "player": "Вячеслав Королев",
     "playerId": 14931,
     "group": "Группа В (Второй этап)",
@@ -12119,6 +12128,15 @@ window.playerGoalsData = [
     "group": "Группа А",
     "team": "Красная машина Юниор",
     "role": "Н",
+    "games": 0,
+    "goals": 0
+  },
+  {
+    "player": "Георгий Тузани",
+    "playerId": 10754,
+    "group": "Группа Б (Второй этап)",
+    "team": "Гранит",
+    "role": "З",
     "games": 0,
     "goals": 0
   },
@@ -12496,6 +12514,15 @@ window.playerGoalsData = [
     "playerId": 10096,
     "group": "Группа Б (Второй этап)",
     "team": "Русь",
+    "role": "Н",
+    "games": 0,
+    "goals": 0
+  },
+  {
+    "player": "Илья Графонов",
+    "playerId": 10657,
+    "group": "Группа Б (Второй этап)",
+    "team": "Гранит",
     "role": "Н",
     "games": 0,
     "goals": 0
