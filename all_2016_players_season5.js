@@ -11718,6 +11718,15 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Алан Мукаев",
+    "playerId": 14016,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
+    "role": "Н",
+    "games": 0,
+    "goals": 0
+  },
+  {
     "player": "Алан Оспан",
     "playerId": 17519,
     "group": "Группа А",

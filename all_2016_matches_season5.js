@@ -5070,21 +5070,6 @@ window.tournamentMatchesData = [
     "status": 0
   },
   {
-    "id": 29645,
-    "homeTeam": "Динамо - Солнцево",
-    "awayTeam": "Запад - Ястребы",
-    "homeGoals": null,
-    "awayGoals": null,
-    "date": "2027-01-23",
-    "time": "",
-    "groupId": 401,
-    "tournamentId": 51,
-    "group": "Группа Б (Второй этап)",
-    "tour": "4 тур",
-    "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
-  },
-  {
     "id": 29969,
     "homeTeam": "Центр",
     "awayTeam": "Метеор",
@@ -5260,6 +5245,21 @@ window.tournamentMatchesData = [
     "groupId": 404,
     "tournamentId": 51,
     "group": "Группа В (Второй этап)",
+    "tour": "4 тур",
+    "tournament": "2016 г.р. 26/27 (формат 4х4)",
+    "status": 0
+  },
+  {
+    "id": 29645,
+    "homeTeam": "Динамо - Солнцево",
+    "awayTeam": "Запад - Ястребы",
+    "homeGoals": null,
+    "awayGoals": null,
+    "date": "2027-01-23",
+    "time": "12:45",
+    "groupId": 401,
+    "tournamentId": 51,
+    "group": "Группа Б (Второй этап)",
     "tour": "4 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
     "status": 0
