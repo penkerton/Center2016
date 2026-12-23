@@ -4068,15 +4068,6 @@ window.playerGoalsData = [
     "goals": 6
   },
   {
-    "player": "Александр Денисов",
-    "playerId": 11067,
-    "group": "Группа Б (Второй этап)",
-    "team": "Красная машина Атлант",
-    "role": "Н",
-    "games": 9,
-    "goals": 6
-  },
-  {
     "player": "Василий Раскачаев",
     "playerId": 10247,
     "group": "Группа Б (Второй этап)",
@@ -7929,15 +7920,6 @@ window.playerGoalsData = [
     "goals": 1
   },
   {
-    "player": "Александр Маренков",
-    "playerId": 11071,
-    "group": "Группа В (Второй этап)",
-    "team": "Академия Бирюкова",
-    "role": "Н",
-    "games": 7,
-    "goals": 1
-  },
-  {
     "player": "Александр Хохлов",
     "playerId": 14199,
     "group": "Группа В (Второй этап)",
@@ -8203,15 +8185,6 @@ window.playerGoalsData = [
     "playerId": 10216,
     "group": "Группа А",
     "team": "Авангард",
-    "role": "Н",
-    "games": 2,
-    "goals": 1
-  },
-  {
-    "player": "Иван Пуриц",
-    "playerId": 10988,
-    "group": "Группа В (Второй этап)",
-    "team": "Буран Москва",
     "role": "Н",
     "games": 2,
     "goals": 1
@@ -11745,6 +11718,15 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Александр Денисов",
+    "playerId": 11067,
+    "group": "Группа В (Второй этап)",
+    "team": "Рыцари",
+    "role": "Н",
+    "games": 0,
+    "goals": 0
+  },
+  {
     "player": "Александр Дмитриев",
     "playerId": 10257,
     "group": "Группа А",
@@ -11776,6 +11758,15 @@ window.playerGoalsData = [
     "playerId": 13369,
     "group": "Группа В (Второй этап)",
     "team": "Буран Москва",
+    "role": "Н",
+    "games": 0,
+    "goals": 0
+  },
+  {
+    "player": "Александр Маренков",
+    "playerId": 11071,
+    "group": "Группа В (Второй этап)",
+    "team": "Рыцари",
     "role": "Н",
     "games": 0,
     "goals": 0
@@ -12456,6 +12447,15 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Иван Пуриц",
+    "playerId": 10988,
+    "group": "Группа В (Второй этап)",
+    "team": "Рыцари",
+    "role": "Н",
+    "games": 0,
+    "goals": 0
+  },
+  {
     "player": "Иван Речун",
     "playerId": 10123,
     "group": "Группа А",
@@ -12789,6 +12789,15 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Марк Попов",
+    "playerId": 10359,
+    "group": "Группа Б (Второй этап)",
+    "team": "Снежные барсы",
+    "role": "Н",
+    "games": 0,
+    "goals": 0
+  },
+  {
     "player": "Марк Цекуль",
     "playerId": 10771,
     "group": "Группа А",
@@ -12881,8 +12890,8 @@ window.playerGoalsData = [
   {
     "player": "Мирон Пономарев",
     "playerId": 10323,
-    "group": "Группа А",
-    "team": "Крылья Советов",
+    "group": "Группа В (Второй этап)",
+    "team": "Созвездие",
     "role": "З",
     "games": 0,
     "goals": 0
