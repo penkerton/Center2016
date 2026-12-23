@@ -12204,6 +12204,15 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Григорий Сотников",
+    "playerId": 13298,
+    "group": "Группа В (Второй этап)",
+    "team": "Пингвины",
+    "role": "З",
+    "games": 0,
+    "goals": 0
+  },
+  {
     "player": "Григорий Шаранда",
     "playerId": 10063,
     "group": "Группа В (Второй этап)",
