@@ -5769,15 +5769,6 @@ window.playerGoalsData = [
     "goals": 3
   },
   {
-    "player": "Михаил Павлов",
-    "playerId": 11394,
-    "group": "Группа А",
-    "team": "Авангард",
-    "role": "Н",
-    "games": 11,
-    "goals": 3
-  },
-  {
     "player": "Савелий Матюнин",
     "playerId": 10852,
     "group": "Группа А",
@@ -5990,15 +5981,6 @@ window.playerGoalsData = [
     "group": "Группа А",
     "team": "Авангард",
     "role": "Н",
-    "games": 6,
-    "goals": 3
-  },
-  {
-    "player": "Гавриил Чадов",
-    "playerId": 10253,
-    "group": "Группа Б (Второй этап)",
-    "team": "Белые медведи",
-    "role": "З",
     "games": 6,
     "goals": 3
   },
@@ -6836,15 +6818,6 @@ window.playerGoalsData = [
     "group": "Группа Б (Второй этап)",
     "team": "Олимпийская деревня - 80",
     "role": "Н",
-    "games": 8,
-    "goals": 2
-  },
-  {
-    "player": "Виктор Воронин",
-    "playerId": 10303,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
-    "role": "З",
     "games": 8,
     "goals": 2
   },
@@ -7844,15 +7817,6 @@ window.playerGoalsData = [
     "group": "Группа Б (Второй этап)",
     "team": "Северная звезда",
     "role": "З",
-    "games": 9,
-    "goals": 1
-  },
-  {
-    "player": "Тимофей Соловьев",
-    "playerId": 13169,
-    "group": "Группа В (Второй этап)",
-    "team": "Академия Бирюкова",
-    "role": "Н",
     "games": 9,
     "goals": 1
   },
@@ -11763,6 +11727,15 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Александр Парамонов",
+    "playerId": 13916,
+    "group": "Группа Б (Второй этап)",
+    "team": "Динамо - Солнцево",
+    "role": "Н",
+    "games": 0,
+    "goals": 0
+  },
+  {
     "player": "Александр Плаксин",
     "playerId": 10013,
     "group": "Группа А",
@@ -11813,6 +11786,15 @@ window.playerGoalsData = [
     "group": "Группа А",
     "team": "Локомотив - 2004",
     "role": "З",
+    "games": 0,
+    "goals": 0
+  },
+  {
+    "player": "Алексей Никифоров",
+    "playerId": 15843,
+    "group": "Группа Б (Второй этап)",
+    "team": "Рязань - ВДВ",
+    "role": "Н",
     "games": 0,
     "goals": 0
   },
@@ -11988,6 +11970,15 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Богдан Носов",
+    "playerId": 13612,
+    "group": "Группа Б (Второй этап)",
+    "team": "Рязань - ВДВ",
+    "role": "З",
+    "games": 0,
+    "goals": 0
+  },
+  {
     "player": "Борис Кузьмин",
     "playerId": 13683,
     "group": "Группа А",
@@ -12011,6 +12002,15 @@ window.playerGoalsData = [
     "group": "Группа В (Второй этап)",
     "team": "Вымпел",
     "role": "В",
+    "games": 0,
+    "goals": 0
+  },
+  {
+    "player": "Виктор Воронин",
+    "playerId": 10303,
+    "group": "Группа А",
+    "team": "Динамо",
+    "role": "З",
     "games": 0,
     "goals": 0
   },
@@ -12101,6 +12101,15 @@ window.playerGoalsData = [
     "group": "Группа В (Второй этап)",
     "team": "Рыцари",
     "role": "Н",
+    "games": 0,
+    "goals": 0
+  },
+  {
+    "player": "Гавриил Чадов",
+    "playerId": 10253,
+    "group": "Группа В (Второй этап)",
+    "team": "Академия Бирюкова",
+    "role": "З",
     "games": 0,
     "goals": 0
   },
@@ -12800,8 +12809,8 @@ window.playerGoalsData = [
   {
     "player": "Марк Цекуль",
     "playerId": 10771,
-    "group": "Группа А",
-    "team": "Динамо",
+    "group": "Группа Б (Второй этап)",
+    "team": "Белые медведи",
     "role": "Н",
     "games": 0,
     "goals": 0
@@ -12821,6 +12830,15 @@ window.playerGoalsData = [
     "group": "Группа В (Второй этап)",
     "team": "Буран Москва",
     "role": "В",
+    "games": 0,
+    "goals": 0
+  },
+  {
+    "player": "Матвей Акишин",
+    "playerId": 13602,
+    "group": "Группа Б (Второй этап)",
+    "team": "Рязань - ВДВ",
+    "role": "Н",
     "games": 0,
     "goals": 0
   },
@@ -12897,11 +12915,29 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Михаил Калягин",
+    "playerId": 13607,
+    "group": "Группа Б (Второй этап)",
+    "team": "Рязань - ВДВ",
+    "role": "Н",
+    "games": 0,
+    "goals": 0
+  },
+  {
     "player": "Михаил Махов",
     "playerId": 10808,
     "group": "Группа А",
     "team": "Красная машина Юниор",
     "role": "В",
+    "games": 0,
+    "goals": 0
+  },
+  {
+    "player": "Михаил Павлов",
+    "playerId": 11394,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
+    "role": "Н",
     "games": 0,
     "goals": 0
   },
@@ -13140,6 +13176,15 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Сергей Абрамов",
+    "playerId": 13601,
+    "group": "Группа Б (Второй этап)",
+    "team": "Рязань - ВДВ",
+    "role": "Н",
+    "games": 0,
+    "goals": 0
+  },
+  {
     "player": "Сергей Войлоков",
     "playerId": 11094,
     "group": "Группа В (Второй этап)",
@@ -13190,6 +13235,15 @@ window.playerGoalsData = [
     "group": "Группа В (Второй этап)",
     "team": "Пингвины",
     "role": "В",
+    "games": 0,
+    "goals": 0
+  },
+  {
+    "player": "Тимофей Зуйков",
+    "playerId": 14265,
+    "group": "Группа Б (Второй этап)",
+    "team": "Рязань - ВДВ",
+    "role": "Н",
     "games": 0,
     "goals": 0
   },
