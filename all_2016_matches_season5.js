@@ -4218,8 +4218,8 @@ window.tournamentMatchesData = [
     "id": 23736,
     "homeTeam": "Академия Михайлова (Москва)",
     "awayTeam": "Арена Плей Трактор (Север)",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 6,
+    "awayGoals": 3,
     "date": "2026-12-26",
     "time": "10:00",
     "groupId": 309,
@@ -4227,14 +4227,14 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "13 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 23745,
     "homeTeam": "ЦСКА",
     "awayTeam": "Спартак",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 1,
+    "awayGoals": 3,
     "date": "2026-12-26",
     "time": "11:30",
     "groupId": 309,
@@ -4242,7 +4242,7 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "13 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
+    "status": 1
   },
   {
     "id": 23739,

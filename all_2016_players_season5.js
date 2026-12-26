@@ -405,6 +405,15 @@ window.playerGoalsData = [
     "goals": 24
   },
   {
+    "player": "Иван Буданов",
+    "playerId": 13176,
+    "group": "Группа А",
+    "team": "Академия Михайлова (Москва)",
+    "role": "Н",
+    "games": 13,
+    "goals": 24
+  },
+  {
     "player": "Артём Шаталов",
     "playerId": 11245,
     "group": "Группа Б (Второй этап)",
@@ -564,15 +573,6 @@ window.playerGoalsData = [
     "team": "Динамо - Солнцево",
     "role": "Н",
     "games": 13,
-    "goals": 22
-  },
-  {
-    "player": "Иван Буданов",
-    "playerId": 13176,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
-    "role": "Н",
-    "games": 12,
     "goals": 22
   },
   {
@@ -2025,6 +2025,15 @@ window.playerGoalsData = [
     "goals": 11
   },
   {
+    "player": "Демид Мокрушин",
+    "playerId": 10549,
+    "group": "Группа А",
+    "team": "Академия Михайлова (Москва)",
+    "role": "Н",
+    "games": 13,
+    "goals": 11
+  },
+  {
     "player": "Дмитрий Димитриев",
     "playerId": 15048,
     "group": "Группа Б (Второй этап)",
@@ -2097,10 +2106,10 @@ window.playerGoalsData = [
     "goals": 11
   },
   {
-    "player": "Демид Мокрушин",
-    "playerId": 10549,
+    "player": "Егор Макарчев",
+    "playerId": 10198,
     "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
+    "team": "Арена Плей Трактор (Север)",
     "role": "Н",
     "games": 12,
     "goals": 11
@@ -2436,15 +2445,6 @@ window.playerGoalsData = [
     "team": "ЦСКА",
     "role": "Н",
     "games": 12,
-    "goals": 10
-  },
-  {
-    "player": "Егор Макарчев",
-    "playerId": 10198,
-    "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
-    "role": "Н",
-    "games": 11,
     "goals": 10
   },
   {
@@ -3420,6 +3420,15 @@ window.playerGoalsData = [
     "goals": 7
   },
   {
+    "player": "Роберт Гордиенко",
+    "playerId": 11184,
+    "group": "Группа А",
+    "team": "Академия Михайлова (Москва)",
+    "role": "Н",
+    "games": 13,
+    "goals": 7
+  },
+  {
     "player": "Семен Кауфман",
     "playerId": 10054,
     "group": "Группа Б (Второй этап)",
@@ -3753,6 +3762,15 @@ window.playerGoalsData = [
     "goals": 6
   },
   {
+    "player": "Александр Петухов",
+    "playerId": 10161,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
+    "role": "Н",
+    "games": 13,
+    "goals": 6
+  },
+  {
     "player": "Артем Анкудинов",
     "playerId": 10716,
     "group": "Группа Б (Второй этап)",
@@ -3906,15 +3924,6 @@ window.playerGoalsData = [
     "goals": 6
   },
   {
-    "player": "Александр Петухов",
-    "playerId": 10161,
-    "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
-    "role": "Н",
-    "games": 12,
-    "goals": 6
-  },
-  {
     "player": "Александр Тарасов",
     "playerId": 10539,
     "group": "Группа А",
@@ -4032,6 +4041,15 @@ window.playerGoalsData = [
     "goals": 6
   },
   {
+    "player": "Михаил Коломиец",
+    "playerId": 10196,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
+    "role": "Н",
+    "games": 11,
+    "goals": 6
+  },
+  {
     "player": "Платон Акимов",
     "playerId": 12162,
     "group": "Группа Б (Второй этап)",
@@ -4054,15 +4072,6 @@ window.playerGoalsData = [
     "playerId": 10787,
     "group": "Группа В (Второй этап)",
     "team": "Центр",
-    "role": "Н",
-    "games": 10,
-    "goals": 6
-  },
-  {
-    "player": "Михаил Коломиец",
-    "playerId": 10196,
-    "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
     "role": "Н",
     "games": 10,
     "goals": 6
@@ -4455,15 +4464,6 @@ window.playerGoalsData = [
     "goals": 5
   },
   {
-    "player": "Роберт Гордиенко",
-    "playerId": 11184,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
-    "role": "Н",
-    "games": 12,
-    "goals": 5
-  },
-  {
     "player": "Савелий Серов",
     "playerId": 11134,
     "group": "Группа А",
@@ -4833,6 +4833,24 @@ window.playerGoalsData = [
     "goals": 4
   },
   {
+    "player": "Владислав Шерстюков",
+    "playerId": 10556,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
+    "role": "З",
+    "games": 13,
+    "goals": 4
+  },
+  {
+    "player": "Вячеслав Клочков",
+    "playerId": 11188,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
+    "role": "Н",
+    "games": 13,
+    "goals": 4
+  },
+  {
     "player": "Максим Сорокин",
     "playerId": 10324,
     "group": "Группа В (Второй этап)",
@@ -4874,15 +4892,6 @@ window.playerGoalsData = [
     "group": "Группа А",
     "team": "Спартак",
     "role": "З",
-    "games": 12,
-    "goals": 4
-  },
-  {
-    "player": "Вячеслав Клочков",
-    "playerId": 11188,
-    "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
-    "role": "Н",
     "games": 12,
     "goals": 4
   },
@@ -5400,6 +5409,15 @@ window.playerGoalsData = [
     "goals": 3
   },
   {
+    "player": "Иван Егушев",
+    "playerId": 12690,
+    "group": "Группа А",
+    "team": "Академия Михайлова (Москва)",
+    "role": "Н",
+    "games": 13,
+    "goals": 3
+  },
+  {
     "player": "Иван Жильников",
     "playerId": 11240,
     "group": "Группа Б (Второй этап)",
@@ -5423,6 +5441,15 @@ window.playerGoalsData = [
     "group": "Группа В (Второй этап)",
     "team": "Пингвины",
     "role": "З",
+    "games": 13,
+    "goals": 3
+  },
+  {
+    "player": "Леон Панюшин",
+    "playerId": 11180,
+    "group": "Группа А",
+    "team": "Академия Михайлова (Москва)",
+    "role": "Н",
     "games": 13,
     "goals": 3
   },
@@ -5535,11 +5562,11 @@ window.playerGoalsData = [
     "goals": 3
   },
   {
-    "player": "Владислав Шерстюков",
-    "playerId": 10556,
+    "player": "Артём Десятов",
+    "playerId": 12427,
     "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
-    "role": "З",
+    "team": "Академия Михайлова (Москва)",
+    "role": "Н",
     "games": 12,
     "goals": 3
   },
@@ -5571,28 +5598,10 @@ window.playerGoalsData = [
     "goals": 3
   },
   {
-    "player": "Иван Егушев",
-    "playerId": 12690,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
-    "role": "Н",
-    "games": 12,
-    "goals": 3
-  },
-  {
     "player": "Иван Карпов",
     "playerId": 10260,
     "group": "Группа А",
     "team": "Локомотив - 2004",
-    "role": "Н",
-    "games": 12,
-    "goals": 3
-  },
-  {
-    "player": "Леон Панюшин",
-    "playerId": 11180,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
     "role": "Н",
     "games": 12,
     "goals": 3
@@ -5661,6 +5670,15 @@ window.playerGoalsData = [
     "goals": 3
   },
   {
+    "player": "Тимофей Романеев",
+    "playerId": 10236,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
+    "role": "Н",
+    "games": 12,
+    "goals": 3
+  },
+  {
     "player": "Тимофей Шаповалов",
     "playerId": 11064,
     "group": "Группа Б (Второй этап)",
@@ -5715,15 +5733,6 @@ window.playerGoalsData = [
     "goals": 3
   },
   {
-    "player": "Артём Десятов",
-    "playerId": 12427,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
-    "role": "Н",
-    "games": 11,
-    "goals": 3
-  },
-  {
     "player": "Григорий Скворцов",
     "playerId": 10555,
     "group": "Группа Б (Второй этап)",
@@ -5769,6 +5778,15 @@ window.playerGoalsData = [
     "goals": 3
   },
   {
+    "player": "Никита Иноземцев",
+    "playerId": 11201,
+    "group": "Группа А",
+    "team": "Академия Михайлова (Москва)",
+    "role": "Н",
+    "games": 11,
+    "goals": 3
+  },
+  {
     "player": "Савелий Матюнин",
     "playerId": 10852,
     "group": "Группа А",
@@ -5778,12 +5796,12 @@ window.playerGoalsData = [
     "goals": 3
   },
   {
-    "player": "Тимофей Романеев",
-    "playerId": 10236,
+    "player": "Александр Маклаков",
+    "playerId": 11205,
     "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
-    "role": "Н",
-    "games": 11,
+    "team": "Академия Михайлова (Москва)",
+    "role": "З",
+    "games": 10,
     "goals": 3
   },
   {
@@ -5827,15 +5845,6 @@ window.playerGoalsData = [
     "playerId": 11398,
     "group": "Группа Б (Второй этап)",
     "team": "Гранит",
-    "role": "Н",
-    "games": 10,
-    "goals": 3
-  },
-  {
-    "player": "Никита Иноземцев",
-    "playerId": 11201,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
     "role": "Н",
     "games": 10,
     "goals": 3
@@ -6453,6 +6462,15 @@ window.playerGoalsData = [
     "goals": 2
   },
   {
+    "player": "Степан Пугачев",
+    "playerId": 10551,
+    "group": "Группа А",
+    "team": "Академия Михайлова (Москва)",
+    "role": "З",
+    "games": 13,
+    "goals": 2
+  },
+  {
     "player": "Филипп Ходеев",
     "playerId": 10251,
     "group": "Группа В (Второй этап)",
@@ -6557,15 +6575,6 @@ window.playerGoalsData = [
     "group": "Группа А",
     "team": "Академия Михайлова (Новомосковск)",
     "role": "Н",
-    "games": 12,
-    "goals": 2
-  },
-  {
-    "player": "Степан Пугачев",
-    "playerId": 10551,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
-    "role": "З",
     "games": 12,
     "goals": 2
   },
@@ -7146,6 +7155,15 @@ window.playerGoalsData = [
     "goals": 1
   },
   {
+    "player": "Егор Солдатенко",
+    "playerId": 10201,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
+    "role": "Н",
+    "games": 13,
+    "goals": 1
+  },
+  {
     "player": "Максим Загвозкин",
     "playerId": 11267,
     "group": "Группа В (Второй этап)",
@@ -7178,6 +7196,15 @@ window.playerGoalsData = [
     "group": "Группа В (Второй этап)",
     "team": "Сталкер",
     "role": "З",
+    "games": 13,
+    "goals": 1
+  },
+  {
+    "player": "Савва Варзин",
+    "playerId": 10561,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
+    "role": "Н",
     "games": 13,
     "goals": 1
   },
@@ -7263,15 +7290,6 @@ window.playerGoalsData = [
     "goals": 1
   },
   {
-    "player": "Егор Солдатенко",
-    "playerId": 10201,
-    "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
-    "role": "Н",
-    "games": 12,
-    "goals": 1
-  },
-  {
     "player": "Кирилл Войлоков",
     "playerId": 9990,
     "group": "Группа А",
@@ -7335,15 +7353,6 @@ window.playerGoalsData = [
     "goals": 1
   },
   {
-    "player": "Савва Варзин",
-    "playerId": 10561,
-    "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
-    "role": "Н",
-    "games": 12,
-    "goals": 1
-  },
-  {
     "player": "Тимофей Лушников",
     "playerId": 9997,
     "group": "Группа А",
@@ -7380,6 +7389,15 @@ window.playerGoalsData = [
     "goals": 1
   },
   {
+    "player": "Арсений Соломатин",
+    "playerId": 10520,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
+    "role": "Н",
+    "games": 11,
+    "goals": 1
+  },
+  {
     "player": "Аскар Зайнуллин",
     "playerId": 12722,
     "group": "Группа А",
@@ -7393,6 +7411,24 @@ window.playerGoalsData = [
     "playerId": 10763,
     "group": "Группа А",
     "team": "Динамо",
+    "role": "Н",
+    "games": 11,
+    "goals": 1
+  },
+  {
+    "player": "Даниил Романов",
+    "playerId": 10237,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
+    "role": "З",
+    "games": 11,
+    "goals": 1
+  },
+  {
+    "player": "Дмитрий Флоря",
+    "playerId": 10204,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
     "role": "Н",
     "games": 11,
     "goals": 1
@@ -7515,15 +7551,6 @@ window.playerGoalsData = [
     "goals": 1
   },
   {
-    "player": "Арсений Соломатин",
-    "playerId": 10520,
-    "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
-    "role": "Н",
-    "games": 10,
-    "goals": 1
-  },
-  {
     "player": "Артемий Алмазов",
     "playerId": 12528,
     "group": "Группа А",
@@ -7578,28 +7605,10 @@ window.playerGoalsData = [
     "goals": 1
   },
   {
-    "player": "Даниил Романов",
-    "playerId": 10237,
-    "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
-    "role": "З",
-    "games": 10,
-    "goals": 1
-  },
-  {
     "player": "Дмитрий Богданов",
     "playerId": 10037,
     "group": "Группа В (Второй этап)",
     "team": "Вымпел",
-    "role": "Н",
-    "games": 10,
-    "goals": 1
-  },
-  {
-    "player": "Дмитрий Флоря",
-    "playerId": 10204,
-    "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
     "role": "Н",
     "games": 10,
     "goals": 1
@@ -7695,12 +7704,12 @@ window.playerGoalsData = [
     "goals": 1
   },
   {
-    "player": "Александр Маклаков",
-    "playerId": 11205,
+    "player": "Ян Голованов",
+    "playerId": 10189,
     "group": "Группа А",
     "team": "Академия Михайлова (Москва)",
-    "role": "З",
-    "games": 9,
+    "role": "Н",
+    "games": 10,
     "goals": 1
   },
   {
@@ -7821,12 +7830,21 @@ window.playerGoalsData = [
     "goals": 1
   },
   {
-    "player": "Ян Голованов",
-    "playerId": 10189,
+    "player": "Федор Степанов",
+    "playerId": 10572,
     "group": "Группа А",
     "team": "Академия Михайлова (Москва)",
     "role": "Н",
     "games": 9,
+    "goals": 1
+  },
+  {
+    "player": "Дмитрий Аникин",
+    "playerId": 10544,
+    "group": "Группа А",
+    "team": "Академия Михайлова (Москва)",
+    "role": "Н",
+    "games": 8,
     "goals": 1
   },
   {
@@ -7875,15 +7893,6 @@ window.playerGoalsData = [
     "goals": 1
   },
   {
-    "player": "Федор Степанов",
-    "playerId": 10572,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
-    "role": "Н",
-    "games": 8,
-    "goals": 1
-  },
-  {
     "player": "Александр Хохлов",
     "playerId": 14199,
     "group": "Группа В (Второй этап)",
@@ -7898,15 +7907,6 @@ window.playerGoalsData = [
     "group": "Группа В (Второй этап)",
     "team": "Центр",
     "role": "З",
-    "games": 7,
-    "goals": 1
-  },
-  {
-    "player": "Дмитрий Аникин",
-    "playerId": 10544,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
-    "role": "Н",
     "games": 7,
     "goals": 1
   },
@@ -8239,6 +8239,15 @@ window.playerGoalsData = [
     "playerId": 324,
     "group": "Группа Б (Второй этап)",
     "team": "Динамо - Солнцево",
+    "role": "Н",
+    "games": 1,
+    "goals": 1
+  },
+  {
+    "player": "Михаил Павлов",
+    "playerId": 11394,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
     "role": "Н",
     "games": 1,
     "goals": 1
@@ -8577,6 +8586,15 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Дарья Терехова",
+    "playerId": 398,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
+    "role": "В",
+    "games": 13,
+    "goals": 0
+  },
+  {
     "player": "Дмитрий Бауэр",
     "playerId": 10106,
     "group": "Группа Б (Второй этап)",
@@ -8595,10 +8613,28 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Егор Баскаков",
+    "playerId": 10206,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
+    "role": "З",
+    "games": 13,
+    "goals": 0
+  },
+  {
     "player": "Иван Емельянов",
     "playerId": 10610,
     "group": "Группа Б (Второй этап)",
     "team": "Красная машина Атлант",
+    "role": "З",
+    "games": 13,
+    "goals": 0
+  },
+  {
+    "player": "Илья Стукалов",
+    "playerId": 10219,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
     "role": "З",
     "games": 13,
     "goals": 0
@@ -8955,11 +8991,11 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
-    "player": "Дарья Терехова",
-    "playerId": 398,
+    "player": "Демид Россейкин",
+    "playerId": 11137,
     "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
-    "role": "В",
+    "team": "Академия Михайлова (Москва)",
+    "role": "З",
     "games": 12,
     "goals": 0
   },
@@ -8982,20 +9018,20 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Дмитрий Петроградов",
+    "playerId": 14209,
+    "group": "Группа А",
+    "team": "Академия Михайлова (Москва)",
+    "role": "З",
+    "games": 12,
+    "goals": 0
+  },
+  {
     "player": "Дмитрий Филькин",
     "playerId": 10524,
     "group": "Группа Б (Второй этап)",
     "team": "Красная машина Атлант",
     "role": "В",
-    "games": 12,
-    "goals": 0
-  },
-  {
-    "player": "Егор Баскаков",
-    "playerId": 10206,
-    "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
-    "role": "З",
     "games": 12,
     "goals": 0
   },
@@ -9040,15 +9076,6 @@ window.playerGoalsData = [
     "playerId": 10566,
     "group": "Группа А",
     "team": "Динамо",
-    "role": "З",
-    "games": 12,
-    "goals": 0
-  },
-  {
-    "player": "Илья Стукалов",
-    "playerId": 10219,
-    "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
     "role": "З",
     "games": 12,
     "goals": 0
@@ -9122,6 +9149,15 @@ window.playerGoalsData = [
     "group": "Группа Б (Второй этап)",
     "team": "Академия Харламова",
     "role": "В",
+    "games": 12,
+    "goals": 0
+  },
+  {
+    "player": "Марк Готин",
+    "playerId": 10335,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
+    "role": "З",
     "games": 12,
     "goals": 0
   },
@@ -9387,24 +9423,6 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
-    "player": "Демид Россейкин",
-    "playerId": 11137,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
-    "role": "З",
-    "games": 11,
-    "goals": 0
-  },
-  {
-    "player": "Дмитрий Петроградов",
-    "playerId": 14209,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
-    "role": "З",
-    "games": 11,
-    "goals": 0
-  },
-  {
     "player": "Иван Гордеев",
     "playerId": 10026,
     "group": "Группа В (Второй этап)",
@@ -9418,6 +9436,15 @@ window.playerGoalsData = [
     "playerId": 10281,
     "group": "Группа А",
     "team": "Локомотив - 2004",
+    "role": "З",
+    "games": 11,
+    "goals": 0
+  },
+  {
+    "player": "Кирилл Драган",
+    "playerId": 10756,
+    "group": "Группа А",
+    "team": "Академия Михайлова (Москва)",
     "role": "З",
     "games": 11,
     "goals": 0
@@ -9437,15 +9464,6 @@ window.playerGoalsData = [
     "group": "Группа А",
     "team": "Динамо",
     "role": "Н",
-    "games": 11,
-    "goals": 0
-  },
-  {
-    "player": "Марк Готин",
-    "playerId": 10335,
-    "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
-    "role": "З",
     "games": 11,
     "goals": 0
   },
@@ -9594,6 +9612,15 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Владимир Семашкин",
+    "playerId": 10542,
+    "group": "Группа А",
+    "team": "Академия Михайлова (Москва)",
+    "role": "В",
+    "games": 10,
+    "goals": 0
+  },
+  {
     "player": "Владислав Бочков",
     "playerId": 10845,
     "group": "Группа А",
@@ -9617,15 +9644,6 @@ window.playerGoalsData = [
     "group": "Группа В (Второй этап)",
     "team": "Рыцари",
     "role": "Н",
-    "games": 10,
-    "goals": 0
-  },
-  {
-    "player": "Кирилл Драган",
-    "playerId": 10756,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
-    "role": "З",
     "games": 10,
     "goals": 0
   },
@@ -9815,15 +9833,6 @@ window.playerGoalsData = [
     "group": "Группа В (Второй этап)",
     "team": "Марьино",
     "role": "З",
-    "games": 9,
-    "goals": 0
-  },
-  {
-    "player": "Владимир Семашкин",
-    "playerId": 10542,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
-    "role": "В",
     "games": 9,
     "goals": 0
   },
@@ -10224,6 +10233,15 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Святослав Чуглин",
+    "playerId": 11213,
+    "group": "Группа А",
+    "team": "Академия Михайлова (Москва)",
+    "role": "З",
+    "games": 7,
+    "goals": 0
+  },
+  {
     "player": "Семён Морозов",
     "playerId": 11101,
     "group": "Группа В (Второй этап)",
@@ -10309,15 +10327,6 @@ window.playerGoalsData = [
     "playerId": 11258,
     "group": "Группа А",
     "team": "Красная машина Юниор",
-    "role": "З",
-    "games": 6,
-    "goals": 0
-  },
-  {
-    "player": "Святослав Чуглин",
-    "playerId": 11213,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
     "role": "З",
     "games": 6,
     "goals": 0
@@ -10800,6 +10809,15 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Ефим Орлов",
+    "playerId": 10534,
+    "group": "Группа А",
+    "team": "Академия Михайлова (Москва)",
+    "role": "З",
+    "games": 3,
+    "goals": 0
+  },
+  {
     "player": "Макар Киреев",
     "playerId": 12163,
     "group": "Группа Б (Второй этап)",
@@ -10926,6 +10944,15 @@ window.playerGoalsData = [
     "goals": 0
   },
   {
+    "player": "Владимир Жданов",
+    "playerId": 10748,
+    "group": "Группа А",
+    "team": "Арена Плей Трактор (Север)",
+    "role": "В",
+    "games": 2,
+    "goals": 0
+  },
+  {
     "player": "Давид Расулов",
     "playerId": 13032,
     "group": "Группа А",
@@ -10940,15 +10967,6 @@ window.playerGoalsData = [
     "group": "Группа А",
     "team": "Локомотив",
     "role": "В",
-    "games": 2,
-    "goals": 0
-  },
-  {
-    "player": "Ефим Орлов",
-    "playerId": 10534,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
-    "role": "З",
     "games": 2,
     "goals": 0
   },
@@ -11237,15 +11255,6 @@ window.playerGoalsData = [
     "group": "Группа В (Второй этап)",
     "team": "Пингвины",
     "role": "Н",
-    "games": 1,
-    "goals": 0
-  },
-  {
-    "player": "Владимир Жданов",
-    "playerId": 10748,
-    "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
-    "role": "В",
     "games": 1,
     "goals": 0
   },
@@ -12929,15 +12938,6 @@ window.playerGoalsData = [
     "group": "Группа А",
     "team": "Красная машина Юниор",
     "role": "В",
-    "games": 0,
-    "goals": 0
-  },
-  {
-    "player": "Михаил Павлов",
-    "playerId": 11394,
-    "group": "Группа А",
-    "team": "Арена Плей Трактор (Север)",
-    "role": "Н",
     "games": 0,
     "goals": 0
   },
