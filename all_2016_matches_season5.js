@@ -4233,8 +4233,8 @@ window.tournamentMatchesData = [
     "id": 23745,
     "homeTeam": "ЦСКА",
     "awayTeam": "Спартак",
-    "homeGoals": 1,
-    "awayGoals": 3,
+    "homeGoals": 3,
+    "awayGoals": 6,
     "date": "2026-12-26",
     "time": "11:30",
     "groupId": 309,
@@ -4242,14 +4242,14 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "13 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 1
+    "status": 2
   },
   {
     "id": 23739,
     "homeTeam": "Академия Михайлова (Тула)",
     "awayTeam": "Крылья Советов",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 5,
+    "awayGoals": 2,
     "date": "2026-12-26",
     "time": "12:30",
     "groupId": 309,
@@ -4257,14 +4257,14 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "13 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 23730,
     "homeTeam": "Академия Михайлова (Новомосковск)",
     "awayTeam": "Динамо",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 3,
+    "awayGoals": 1,
     "date": "2026-12-26",
     "time": "12:45",
     "groupId": 309,
@@ -4272,14 +4272,14 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "13 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 23742,
     "homeTeam": "Локомотив",
     "awayTeam": "Красная машина Юниор",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 10,
+    "awayGoals": 1,
     "date": "2026-12-26",
     "time": "13:00",
     "groupId": 309,
@@ -4287,14 +4287,14 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "13 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 23733,
     "homeTeam": "Локомотив - 2004",
     "awayTeam": "Авангард",
-    "homeGoals": null,
-    "awayGoals": null,
+    "homeGoals": 1,
+    "awayGoals": 6,
     "date": "2026-12-26",
     "time": "14:30",
     "groupId": 309,
@@ -4302,7 +4302,7 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "13 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
+    "status": 2
   },
   {
     "id": 29621,
