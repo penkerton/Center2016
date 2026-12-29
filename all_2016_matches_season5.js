@@ -4425,21 +4425,6 @@ window.tournamentMatchesData = [
     "status": 0
   },
   {
-    "id": 23763,
-    "homeTeam": "Авангард",
-    "awayTeam": "Академия Михайлова (Новомосковск)",
-    "homeGoals": null,
-    "awayGoals": null,
-    "date": "2027-01-09",
-    "time": "",
-    "groupId": 309,
-    "tournamentId": 48,
-    "group": "Группа А",
-    "tour": "14 тур",
-    "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
-  },
-  {
     "id": 23760,
     "homeTeam": "Арена Плей Трактор (Север)",
     "awayTeam": "Локомотив - 2004",
@@ -4560,6 +4545,21 @@ window.tournamentMatchesData = [
     "status": 0
   },
   {
+    "id": 23763,
+    "homeTeam": "Авангард",
+    "awayTeam": "Академия Михайлова (Новомосковск)",
+    "homeGoals": null,
+    "awayGoals": null,
+    "date": "2027-01-09",
+    "time": "14:30",
+    "groupId": 309,
+    "tournamentId": 48,
+    "group": "Группа А",
+    "tour": "14 тур",
+    "tournament": "2016 г.р. 26/27 (формат 5х5)",
+    "status": 0
+  },
+  {
     "id": 29618,
     "homeTeam": "Академия Харламова",
     "awayTeam": "Витязь (Подольск)",
@@ -4590,21 +4590,6 @@ window.tournamentMatchesData = [
     "status": 0
   },
   {
-    "id": 29603,
-    "homeTeam": "Красная машина Атлант",
-    "awayTeam": "Балашиха",
-    "homeGoals": null,
-    "awayGoals": null,
-    "date": "2027-01-12",
-    "time": "",
-    "groupId": 401,
-    "tournamentId": 51,
-    "group": "Группа Б (Второй этап)",
-    "tour": "2 тур",
-    "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
-  },
-  {
     "id": 23778,
     "homeTeam": "Академия Михайлова (Тула)",
     "awayTeam": "Спартак",
@@ -4617,6 +4602,21 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "15 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
+    "status": 0
+  },
+  {
+    "id": 29603,
+    "homeTeam": "Красная машина Атлант",
+    "awayTeam": "Балашиха",
+    "homeGoals": null,
+    "awayGoals": null,
+    "date": "2027-01-12",
+    "time": "17:00",
+    "groupId": 401,
+    "tournamentId": 51,
+    "group": "Группа Б (Второй этап)",
+    "tour": "2 тур",
+    "tournament": "2016 г.р. 26/27 (формат 4х4)",
     "status": 0
   },
   {
