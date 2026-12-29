@@ -3087,6 +3087,15 @@ window.playerGoalsData = [
     "goals": 8
   },
   {
+    "player": "Роберт Гордиенко",
+    "playerId": 11184,
+    "group": "Группа А",
+    "team": "Академия Михайлова (Москва)",
+    "role": "Н",
+    "games": 13,
+    "goals": 8
+  },
+  {
     "player": "Родион Игнатков",
     "playerId": 10979,
     "group": "Группа Б (Второй этап)",
@@ -3442,15 +3451,6 @@ window.playerGoalsData = [
     "playerId": 10442,
     "group": "Группа В (Второй этап)",
     "team": "Буран Москва",
-    "role": "Н",
-    "games": 13,
-    "goals": 7
-  },
-  {
-    "player": "Роберт Гордиенко",
-    "playerId": 11184,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
     "role": "Н",
     "games": 13,
     "goals": 7
@@ -5859,15 +5859,6 @@ window.playerGoalsData = [
     "goals": 3
   },
   {
-    "player": "Александр Маклаков",
-    "playerId": 11205,
-    "group": "Группа А",
-    "team": "Академия Михайлова (Москва)",
-    "role": "З",
-    "games": 10,
-    "goals": 3
-  },
-  {
     "player": "Антонина Данькина",
     "playerId": 144,
     "group": "Группа В (Второй этап)",
@@ -6738,6 +6729,15 @@ window.playerGoalsData = [
     "team": "Крылья Советов",
     "role": "Н",
     "games": 11,
+    "goals": 2
+  },
+  {
+    "player": "Александр Маклаков",
+    "playerId": 11205,
+    "group": "Группа А",
+    "team": "Академия Михайлова (Москва)",
+    "role": "З",
+    "games": 10,
     "goals": 2
   },
   {
@@ -11929,15 +11929,6 @@ window.playerGoalsData = [
     "playerId": 13239,
     "group": "Группа А",
     "team": "Академия Михайлова (Тула)",
-    "role": "Н",
-    "games": 0,
-    "goals": 0
-  },
-  {
-    "player": "Артемий Керимов",
-    "playerId": 11175,
-    "group": "Группа А",
-    "team": "Авангард",
     "role": "Н",
     "games": 0,
     "goals": 0
