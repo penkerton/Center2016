@@ -4335,21 +4335,6 @@ window.tournamentMatchesData = [
     "status": 0
   },
   {
-    "id": 29933,
-    "homeTeam": "Метеор",
-    "awayTeam": "Рыцари",
-    "homeGoals": null,
-    "awayGoals": null,
-    "date": "2027-01-09",
-    "time": "",
-    "groupId": 404,
-    "tournamentId": 51,
-    "group": "Группа В (Второй этап)",
-    "tour": "2 тур",
-    "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
-  },
-  {
     "id": 29930,
     "homeTeam": "Центр",
     "awayTeam": "Сталкер",
@@ -4480,6 +4465,21 @@ window.tournamentMatchesData = [
     "groupId": 401,
     "tournamentId": 51,
     "group": "Группа Б (Второй этап)",
+    "tour": "2 тур",
+    "tournament": "2016 г.р. 26/27 (формат 4х4)",
+    "status": 0
+  },
+  {
+    "id": 29933,
+    "homeTeam": "Метеор",
+    "awayTeam": "Рыцари",
+    "homeGoals": null,
+    "awayGoals": null,
+    "date": "2027-01-09",
+    "time": "11:45",
+    "groupId": 404,
+    "tournamentId": 51,
+    "group": "Группа В (Второй этап)",
     "tour": "2 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
     "status": 0
