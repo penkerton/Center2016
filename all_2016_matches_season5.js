@@ -4800,21 +4800,6 @@ window.tournamentMatchesData = [
     "status": 0
   },
   {
-    "id": 23781,
-    "homeTeam": "Локомотив",
-    "awayTeam": "ЦСКА",
-    "homeGoals": null,
-    "awayGoals": null,
-    "date": "2027-01-16",
-    "time": "",
-    "groupId": 309,
-    "tournamentId": 48,
-    "group": "Группа А",
-    "tour": "15 тур",
-    "tournament": "2016 г.р. 26/27 (формат 5х5)",
-    "status": 0
-  },
-  {
     "id": 23775,
     "homeTeam": "Академия Михайлова (Москва)",
     "awayTeam": "Красная машина Юниор",
@@ -4867,6 +4852,21 @@ window.tournamentMatchesData = [
     "awayGoals": null,
     "date": "2027-01-16",
     "time": "",
+    "groupId": 309,
+    "tournamentId": 48,
+    "group": "Группа А",
+    "tour": "15 тур",
+    "tournament": "2016 г.р. 26/27 (формат 5х5)",
+    "status": 0
+  },
+  {
+    "id": 23781,
+    "homeTeam": "Локомотив",
+    "awayTeam": "ЦСКА",
+    "homeGoals": null,
+    "awayGoals": null,
+    "date": "2027-01-16",
+    "time": "12:30",
     "groupId": 309,
     "tournamentId": 48,
     "group": "Группа А",
