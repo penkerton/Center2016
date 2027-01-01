@@ -4350,36 +4350,6 @@ window.tournamentMatchesData = [
     "status": 0
   },
   {
-    "id": 29927,
-    "homeTeam": "Янтарь",
-    "awayTeam": "Академия Бирюкова",
-    "homeGoals": null,
-    "awayGoals": null,
-    "date": "2027-01-09",
-    "time": "",
-    "groupId": 404,
-    "tournamentId": 51,
-    "group": "Группа В (Второй этап)",
-    "tour": "2 тур",
-    "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
-  },
-  {
-    "id": 29924,
-    "homeTeam": "Вымпел",
-    "awayTeam": "Синяя птица",
-    "homeGoals": null,
-    "awayGoals": null,
-    "date": "2027-01-09",
-    "time": "",
-    "groupId": 404,
-    "tournamentId": 51,
-    "group": "Группа В (Второй этап)",
-    "tour": "2 тур",
-    "tournament": "2016 г.р. 26/27 (формат 4х4)",
-    "status": 0
-  },
-  {
     "id": 29918,
     "homeTeam": "Созвездие",
     "awayTeam": "Арктика",
@@ -4407,6 +4377,21 @@ window.tournamentMatchesData = [
     "group": "Группа А",
     "tour": "14 тур",
     "tournament": "2016 г.р. 26/27 (формат 5х5)",
+    "status": 0
+  },
+  {
+    "id": 29924,
+    "homeTeam": "Вымпел",
+    "awayTeam": "Синяя птица",
+    "homeGoals": null,
+    "awayGoals": null,
+    "date": "2027-01-09",
+    "time": "09:30",
+    "groupId": 404,
+    "tournamentId": 51,
+    "group": "Группа В (Второй этап)",
+    "tour": "2 тур",
+    "tournament": "2016 г.р. 26/27 (формат 4х4)",
     "status": 0
   },
   {
@@ -4465,6 +4450,21 @@ window.tournamentMatchesData = [
     "groupId": 401,
     "tournamentId": 51,
     "group": "Группа Б (Второй этап)",
+    "tour": "2 тур",
+    "tournament": "2016 г.р. 26/27 (формат 4х4)",
+    "status": 0
+  },
+  {
+    "id": 29927,
+    "homeTeam": "Янтарь",
+    "awayTeam": "Академия Бирюкова",
+    "homeGoals": null,
+    "awayGoals": null,
+    "date": "2027-01-09",
+    "time": "11:30",
+    "groupId": 404,
+    "tournamentId": 51,
+    "group": "Группа В (Второй этап)",
     "tour": "2 тур",
     "tournament": "2016 г.р. 26/27 (формат 4х4)",
     "status": 0
